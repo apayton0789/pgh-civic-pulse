@@ -1,6 +1,6 @@
 [
   {
-    "id": "src-meeting-21-video",
+    "id": "src-meeting-22-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-08",
     "url": "https://www.youtube.com/watch?v=Y_wPtLmCgHo",
     "publishedDate": "2026-12-08",
@@ -10,7 +10,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-21-record",
+    "id": "src-meeting-22-record",
     "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/4/2",
     "url": "https://www.youtube.com/watch?v=Y_wPtLmCgHo",
     "publishedDate": "2026-12-08",
@@ -18,6 +18,16 @@
     "sourceType": "meeting_record",
     "confidenceLevel": "high",
     "agendaItem": "Budget Hearing"
+  },
+  {
+    "id": "src-news-27",
+    "title": "Pittsburgh businesses are putting AI to work. Who&#8217;s actually benefiting?",
+    "url": "https://www.publicsource.org/pittsburgh-businesses-nonprofits-ai/",
+    "publishedDate": "2026-12-08",
+    "retrievedDate": "2026-12-08",
+    "sourceType": "secondary",
+    "confidenceLevel": "medium",
+    "quote": "“We can't say very much at all about the impact of this invention on the productivity or the employment of the firms that use it.\" — Lee Branstetter, an economist at Carnegie Mellon University The pos"
   },
   {
     "id": "src-meeting-29-video",
@@ -160,7 +170,7 @@
     "agendaItem": "Regular Meeting"
   },
   {
-    "id": "src-news-26",
+    "id": "src-news-28",
     "title": "In Elizabeth Forward, schools may close even as a data center promises a windfall",
     "url": "https://www.publicsource.org/elizabeth-forward-school-closures-data-center/",
     "publishedDate": "2026-12-07",
@@ -188,6 +198,16 @@
     "sourceType": "meeting_record",
     "confidenceLevel": "high",
     "agendaItem": "Board Meeting"
+  },
+  {
+    "id": "src-news-26",
+    "title": "Allegheny County, partners detail winter homeless shelter plans as temperatures drop",
+    "url": "https://www.publicsource.org/allegheny-county-winter-homeless-shelter-plan/",
+    "publishedDate": "2026-12-08",
+    "retrievedDate": "2026-12-08",
+    "sourceType": "secondary",
+    "confidenceLevel": "medium",
+    "quote": "Allegheny County says everyone will have a place to sleep this winter. Almost 800 people were in emergency shelter as of Dec. 7. The post Allegheny County, partners detail winter homeless shelter plan"
   },
   {
     "id": "src-meeting-14-video",
@@ -422,7 +442,7 @@
   {
     "id": "src-dev-22",
     "title": "In Progress",
-    "url": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#7903161710171e3909100d0d0a1b0c0b1e110918571e160f",
+    "url": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#403a2f2e292e27003029343433223532272830216e272f36",
     "publishedDate": "2026-12-08",
     "retrievedDate": "2026-12-08",
     "sourceType": "government_document",
@@ -529,7 +549,7 @@
     "agendaItem": "Public Hearing"
   },
   {
-    "id": "src-news-28",
+    "id": "src-news-30",
     "title": "Better engagement or safety concern? Students face statewide cellphone ban.",
     "url": "https://www.publicsource.org/pennsylvania-school-cellphone-ban-students/",
     "publishedDate": "2026-12-03",
@@ -539,7 +559,7 @@
     "quote": "“You kind of really have to relearn those social skills without using phones,” said one Allderdice High student. The post Better engagement or safety concern? Students face statewide cellphone ban. ap"
   },
   {
-    "id": "src-meeting-20-video",
+    "id": "src-meeting-21-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-04",
     "url": "https://www.youtube.com/watch?v=Te83eIMVFB4",
     "publishedDate": "2026-12-04",
@@ -549,7 +569,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-20-record",
+    "id": "src-meeting-21-record",
     "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/4/26",
     "url": "https://www.youtube.com/watch?v=Te83eIMVFB4",
     "publishedDate": "2026-12-04",
@@ -559,7 +579,7 @@
     "agendaItem": "Budget Hearing"
   },
   {
-    "id": "src-meeting-22-video",
+    "id": "src-meeting-23-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-03",
     "url": "https://www.youtube.com/watch?v=j4V2YGjalY4",
     "publishedDate": "2026-12-03",
@@ -569,7 +589,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-22-record",
+    "id": "src-meeting-23-record",
     "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing  - 12/3/26",
     "url": "https://www.youtube.com/watch?v=j4V2YGjalY4",
     "publishedDate": "2026-12-03",
@@ -579,7 +599,7 @@
     "agendaItem": "Budget Hearing"
   },
   {
-    "id": "src-meeting-24-video",
+    "id": "src-meeting-25-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-03",
     "url": "https://www.youtube.com/watch?v=3keUsiIWTD0",
     "publishedDate": "2026-12-03",
@@ -589,7 +609,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-24-record",
+    "id": "src-meeting-25-record",
     "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/3/26",
     "url": "https://www.youtube.com/watch?v=3keUsiIWTD0",
     "publishedDate": "2026-12-03",
@@ -599,7 +619,7 @@
     "agendaItem": "Budget Hearing"
   },
   {
-    "id": "src-meeting-25-video",
+    "id": "src-meeting-26-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-02",
     "url": "https://www.youtube.com/watch?v=cF8KhKX_mLk",
     "publishedDate": "2026-12-02",
@@ -609,7 +629,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-25-record",
+    "id": "src-meeting-26-record",
     "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/2/26",
     "url": "https://www.youtube.com/watch?v=cF8KhKX_mLk",
     "publishedDate": "2026-12-02",
@@ -739,7 +759,7 @@
     "agendaItem": "Regular Meeting"
   },
   {
-    "id": "src-meeting-27-video",
+    "id": "src-meeting-28-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-01",
     "url": "https://www.youtube.com/watch?v=JvRJ19ZOkGo",
     "publishedDate": "2026-12-01",
@@ -749,7 +769,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-27-record",
+    "id": "src-meeting-28-record",
     "title": "Pittsburgh City Council Regular Meeting — Housing Opportunity Fund Meeting - 12/1/26",
     "url": "https://www.youtube.com/watch?v=JvRJ19ZOkGo",
     "publishedDate": "2026-12-01",
@@ -759,27 +779,7 @@
     "agendaItem": "Regular Meeting"
   },
   {
-    "id": "src-meeting-28-video",
-    "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-01",
-    "url": "https://www.youtube.com/watch?v=lerLxVJ6jJw",
-    "publishedDate": "2026-12-01",
-    "retrievedDate": "2026-12-08",
-    "sourceType": "video",
-    "confidenceLevel": "high",
-    "speaker": "City Channel Pittsburgh"
-  },
-  {
-    "id": "src-meeting-28-record",
-    "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/1/26",
-    "url": "https://www.youtube.com/watch?v=lerLxVJ6jJw",
-    "publishedDate": "2026-12-01",
-    "retrievedDate": "2026-12-08",
-    "sourceType": "meeting_record",
-    "confidenceLevel": "high",
-    "agendaItem": "Budget Hearing"
-  },
-  {
-    "id": "src-news-27",
+    "id": "src-news-29",
     "title": "Three Greensburg mall jobs taught me how not to climb the career ladder",
     "url": "https://www.publicsource.org/greensburg-mall-jobs-1980s/",
     "publishedDate": "2026-12-04",
@@ -789,7 +789,7 @@
     "quote": "\"The counter there had a direct sightline to the G.C. Murphy where I had spent years as a child conducting unauthorized candy sampling, so it is possible the interviewer had witnessed my sampling work"
   },
   {
-    "id": "src-news-29",
+    "id": "src-news-31",
     "title": "UPMC Children’s doctors brace for layoffs, cuts amid financial stresses",
     "url": "https://www.publicsource.org/upmc-childrens-hospital-budget-cuts/",
     "publishedDate": "2026-12-02",
@@ -799,7 +799,7 @@
     "quote": "UPMC said that the nonprofit “continually adjusts its operations to meet the demands of an increasingly challenging health care environment.” The post UPMC Children’s doctors brace for layoffs, cuts a"
   },
   {
-    "id": "src-news-30",
+    "id": "src-news-32",
     "title": "The scientist who kickstarted Pennsylvania’s fracking boom thought gas would be a ‘bridge fuel’",
     "url": "https://www.publicsource.org/pennsylvania-shale-fracking-gas-renewables-energy/",
     "publishedDate": "2026-12-02",
@@ -807,16 +807,6 @@
     "sourceType": "secondary",
     "confidenceLevel": "medium",
     "quote": "“I really was optimistic that wind and solar were going to become American industries, and America was going to have the best solar cells, and that gas was going to serve as a bridge fuel.” — Terry En"
-  },
-  {
-    "id": "src-news-32",
-    "title": "Mayor’s plan to zero out housing fund among most controversial budget moves",
-    "url": "https://www.publicsource.org/pittsburgh-housing-opportunity-fund-budget-cut/",
-    "publishedDate": "2026-12-01",
-    "retrievedDate": "2026-12-08",
-    "sourceType": "secondary",
-    "confidenceLevel": "medium",
-    "quote": "“I think that there is a lot of appetite on council to figure out a way to maintain the fund and to fund it as fully as we possibly can this year,” said Pittsburgh City Council Finance Chair Erika Str"
   },
   {
     "id": "src-meeting-32-video",
@@ -860,6 +850,26 @@
   },
   {
     "id": "src-meeting-19-video",
+    "title": "Pittsburgh Government Channel — Pittsburgh Commission on Human Relations (CHR) Meeting — 2026-12-07",
+    "url": "https://www.youtube.com/watch?v=t-hjY7-rkRU",
+    "publishedDate": "2026-12-07",
+    "retrievedDate": "2026-12-08",
+    "sourceType": "video",
+    "confidenceLevel": "high",
+    "speaker": "Pittsburgh Government Channel"
+  },
+  {
+    "id": "src-meeting-19-record",
+    "title": "Pittsburgh Commission on Human Relations (CHR) Regular Meeting — Pittsburgh Commission on Human Relations Meeting - 12/7/26",
+    "url": "https://www.youtube.com/watch?v=t-hjY7-rkRU",
+    "publishedDate": "2026-12-07",
+    "retrievedDate": "2026-12-08",
+    "sourceType": "meeting_record",
+    "confidenceLevel": "high",
+    "agendaItem": "Regular Meeting"
+  },
+  {
+    "id": "src-meeting-20-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-07",
     "url": "https://www.youtube.com/watch?v=g_EWsPaQzaU",
     "publishedDate": "2026-12-07",
@@ -869,7 +879,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-19-record",
+    "id": "src-meeting-20-record",
     "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Post-Agenda - 12/7/26",
     "url": "https://www.youtube.com/watch?v=g_EWsPaQzaU",
     "publishedDate": "2026-12-07",
@@ -879,7 +889,7 @@
     "agendaItem": "Regular Meeting"
   },
   {
-    "id": "src-news-31",
+    "id": "src-news-33",
     "title": "A Mt. Lebanon tragedy is a call to action on men’s mental health",
     "url": "https://www.publicsource.org/mt-lebanon-tragedy-fathers-mental-health/",
     "publishedDate": "2026-12-02",
@@ -1099,7 +1109,7 @@
     "quote": "Hazelwood Green, redeveloped by RIDC from the former LTV Steel mill site, is becoming a nationally recognized hub for robotics, artificial intelligence, and life sciences with the official opening of "
   },
   {
-    "id": "src-meeting-23-video",
+    "id": "src-meeting-24-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-03",
     "url": "https://www.youtube.com/watch?v=qAcZCuxv9Fs",
     "publishedDate": "2026-12-03",
@@ -1109,7 +1119,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-23-record",
+    "id": "src-meeting-24-record",
     "title": "Pittsburgh City Council Regular Meeting — Gender Equity Commission Meeting - 12/3/26",
     "url": "https://www.youtube.com/watch?v=qAcZCuxv9Fs",
     "publishedDate": "2026-12-03",
@@ -1119,7 +1129,7 @@
     "agendaItem": "Regular Meeting"
   },
   {
-    "id": "src-meeting-26-video",
+    "id": "src-meeting-27-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-02",
     "url": "https://www.youtube.com/watch?v=QMBGT80JJNs",
     "publishedDate": "2026-12-02",
@@ -1129,7 +1139,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-26-record",
+    "id": "src-meeting-27-record",
     "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Standing Committees - 12/2/26",
     "url": "https://www.youtube.com/watch?v=QMBGT80JJNs",
     "publishedDate": "2026-12-02",
