@@ -1,11 +1,11 @@
 [
   {
-    "id": "meeting-22",
+    "id": "meeting-24",
     "headline": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/4/2",
     "governmentLevel": "local",
     "topicArea": "City Governance",
     "whyItMatters": "Decisions by Pittsburgh City Council affect city services and policy.",
-    "whatChanged": "Pittsburgh City Council held Budget Hearing on 2026-12-08.",
+    "whatChanged": "Pittsburgh City Council held Budget Hearing on 2026-12-10.",
     "urgency": "low",
     "actionNeeded": "Watch recording for full proceedings.",
     "keyStakeholders": [
@@ -15,33 +15,33 @@
       {
         "text": "Topics from title: Budget. Full discussion available in the video recording.",
         "sourceIds": [
-          "src-meeting-22-video"
+          "src-meeting-24-video"
         ]
       },
       {
         "text": "To read the full transcript: open the video on YouTube, then click “Show transcript” in the description panel.",
         "sourceIds": [
-          "src-meeting-22-video"
+          "src-meeting-24-video"
         ]
       }
     ],
     "sources": [
       {
-        "id": "src-meeting-22-video",
-        "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-08",
+        "id": "src-meeting-24-video",
+        "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-10",
         "url": "https://www.youtube.com/watch?v=Y_wPtLmCgHo",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "video",
         "confidenceLevel": "high",
         "speaker": "City Channel Pittsburgh"
       },
       {
-        "id": "src-meeting-22-record",
+        "id": "src-meeting-24-record",
         "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/4/2",
         "url": "https://www.youtube.com/watch?v=Y_wPtLmCgHo",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "meeting_record",
         "confidenceLevel": "high",
         "agendaItem": "Budget Hearing"
@@ -53,89 +53,25 @@
     "localRelevance": 6,
     "influenceability": 3,
     "displayHeadline": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/4/2",
-    "oneLineSummary": "Pittsburgh City Council Budget Hearing on 2026-12-08.",
+    "oneLineSummary": "Pittsburgh City Council Budget Hearing on 2026-12-10.",
     "categoryTag": "City Governance",
     "categoryColor": "#6b7280",
     "keyStatOrQuote": "Pittsburgh City Council",
-    "strongestSourceLabel": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-08",
+    "strongestSourceLabel": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-10",
     "strongestSourceUrl": "https://www.youtube.com/watch?v=Y_wPtLmCgHo",
     "callToAction": "Attend next Pittsburgh City Council meeting",
-    "infographicCaption": "Pittsburgh City Council — 2026-12-08",
-    "date": "2026-12-08",
-    "relatedMeetingId": 22,
-    "feedbackOpportunity": false
-  },
-  {
-    "id": "news-27",
-    "headline": "Pittsburgh businesses are putting AI to work. Who&#8217;s actually benefiting?",
-    "governmentLevel": "local",
-    "topicArea": "Infrastructure/Transit",
-    "whyItMatters": "This development affects the Infrastructure/Transit sector in Pittsburgh.",
-    "whatChanged": "“We can't say very much at all about the impact of this invention on the productivity or the employment of the firms that use it.\" — Lee Branstetter, an economist at Carnegie Mellon University The post Pittsburgh businesses are putting AI to work. Who&#8217;s actually benefiting? appeared first on P",
-    "urgency": "medium",
-    "actionNeeded": "Stay informed about this development.",
-    "keyStakeholders": [
-      "PublicSource",
-      "Oakland",
-      "PITTSBURGH"
-    ],
-    "evidenceBullets": [
-      {
-        "text": "“We can't say very much at all about the impact of this invention on the productivity or the employment of the firms that use it.\" — Lee Branstetter, an economist at Carnegie Mellon University The post Pittsburgh businesses are putting AI to work.",
-        "sourceIds": [
-          "src-news-27"
-        ]
-      },
-      {
-        "text": "Who&#8217;s actually benefiting? appeared first on Pittsburgh&#039;s Public Source.",
-        "sourceIds": [
-          "src-news-27"
-        ]
-      },
-      {
-        "text": "PublicSource is a nonprofit news organization serving the Pittsburgh region.",
-        "sourceIds": [
-          "src-news-27"
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "id": "src-news-27",
-        "title": "Pittsburgh businesses are putting AI to work. Who&#8217;s actually benefiting?",
-        "url": "https://www.publicsource.org/pittsburgh-businesses-nonprofits-ai/",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
-        "sourceType": "secondary",
-        "confidenceLevel": "medium",
-        "quote": "“We can't say very much at all about the impact of this invention on the productivity or the employment of the firms that use it.\" — Lee Branstetter, an economist at Carnegie Mellon University The pos"
-      }
-    ],
-    "confidenceLevel": "medium",
-    "importanceScore": 6,
-    "urgencyScore": 5,
-    "localRelevance": 6,
-    "influenceability": 5,
-    "displayHeadline": "Pittsburgh businesses are putting AI to work. Who&#8217;s actually benefiting?",
-    "oneLineSummary": "“We can't say very much at all about the impact of this invention on the productivity or the employment of the firms tha",
-    "categoryTag": "Infrastructure/Transit",
-    "categoryColor": "#eab308",
-    "keyStatOrQuote": "“We can't say very much at all about the impact of this invention on the productivity or the employm",
-    "strongestSourceLabel": "PublicSource — 2026-12-08",
-    "strongestSourceUrl": "https://www.publicsource.org/pittsburgh-businesses-nonprofits-ai/",
-    "callToAction": "Read the full report",
-    "infographicCaption": "PublicSource — 2026-12-08",
-    "date": "2026-12-08",
-    "relatedNewsId": 27,
+    "infographicCaption": "Pittsburgh City Council — 2026-12-10",
+    "date": "2026-12-10",
+    "relatedMeetingId": 24,
     "feedbackOpportunity": false
   },
   {
     "id": "meeting-29",
-    "headline": "Pittsburgh Public Schools Board Board Meeting — Budget and Finance Meeting - December 7, 2026",
+    "headline": "Pittsburgh Public Schools Board Public Hearing — Budget Public Hearing - December 9, 2026",
     "governmentLevel": "local",
     "topicArea": "Education",
     "whyItMatters": "Decisions by Pittsburgh Public Schools Board affect city services and policy.",
-    "whatChanged": "Pittsburgh Public Schools Board held Board Meeting on 2026-12-07.",
+    "whatChanged": "Pittsburgh Public Schools Board held Public Hearing on 2026-12-09.",
     "urgency": "low",
     "actionNeeded": "Watch recording for full proceedings.",
     "keyStakeholders": [
@@ -143,7 +79,7 @@
     ],
     "evidenceBullets": [
       {
-        "text": "Topics from title: Budget. Full discussion available in the video recording.",
+        "text": "Topics from title: Budget, Public Input. Full discussion available in the video recording.",
         "sourceIds": [
           "src-meeting-29-video"
         ]
@@ -158,23 +94,23 @@
     "sources": [
       {
         "id": "src-meeting-29-video",
-        "title": "Pittsburgh Public Schools — Pittsburgh Public Schools Board Meeting — 2026-12-07",
-        "url": "https://www.youtube.com/watch?v=5I_Oo5caZOo",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
+        "title": "Pittsburgh Public Schools — Pittsburgh Public Schools Board Meeting — 2026-12-09",
+        "url": "https://www.youtube.com/watch?v=YH6416U_gxw",
+        "publishedDate": "2026-12-09",
+        "retrievedDate": "2026-12-10",
         "sourceType": "video",
         "confidenceLevel": "high",
         "speaker": "Pittsburgh Public Schools"
       },
       {
         "id": "src-meeting-29-record",
-        "title": "Pittsburgh Public Schools Board Board Meeting — Budget and Finance Meeting - December 7, 2026",
-        "url": "https://www.youtube.com/watch?v=5I_Oo5caZOo",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
+        "title": "Pittsburgh Public Schools Board Public Hearing — Budget Public Hearing - December 9, 2026",
+        "url": "https://www.youtube.com/watch?v=YH6416U_gxw",
+        "publishedDate": "2026-12-09",
+        "retrievedDate": "2026-12-10",
         "sourceType": "meeting_record",
         "confidenceLevel": "high",
-        "agendaItem": "Board Meeting"
+        "agendaItem": "Public Hearing"
       }
     ],
     "confidenceLevel": "low",
@@ -182,172 +118,47 @@
     "urgencyScore": 2,
     "localRelevance": 6,
     "influenceability": 3,
-    "displayHeadline": "Pittsburgh Public Schools Board Board Meeting — Budget and Finance Meeting - December 7, 2026",
-    "oneLineSummary": "Pittsburgh Public Schools Board Board Meeting on 2026-12-07.",
+    "displayHeadline": "Pittsburgh Public Schools Board Public Hearing — Budget Public Hearing - December 9, 2026",
+    "oneLineSummary": "Pittsburgh Public Schools Board Public Hearing on 2026-12-09.",
     "categoryTag": "Education",
     "categoryColor": "#6b7280",
     "keyStatOrQuote": "Pittsburgh Public Schools Board",
-    "strongestSourceLabel": "Pittsburgh Public Schools — Pittsburgh Public Schools Board Meeting — 2026-12-07",
-    "strongestSourceUrl": "https://www.youtube.com/watch?v=5I_Oo5caZOo",
+    "strongestSourceLabel": "Pittsburgh Public Schools — Pittsburgh Public Schools Board Meeting — 2026-12-09",
+    "strongestSourceUrl": "https://www.youtube.com/watch?v=YH6416U_gxw",
     "callToAction": "Attend next Pittsburgh Public Schools Board meeting",
-    "infographicCaption": "Pittsburgh Public Schools Board — 2026-12-07",
-    "date": "2026-12-07",
+    "infographicCaption": "Pittsburgh Public Schools Board — 2026-12-09",
+    "date": "2026-12-09",
     "relatedMeetingId": 29,
     "feedbackOpportunity": false
   },
   {
-    "id": "meeting-30",
-    "headline": "Pittsburgh Public Schools Board Board Meeting — School Board Reorganization Meeting - December 7, 2026",
-    "governmentLevel": "local",
-    "topicArea": "Education",
-    "whyItMatters": "Decisions by Pittsburgh Public Schools Board affect city services and policy.",
-    "whatChanged": "Pittsburgh Public Schools Board held Board Meeting on 2026-12-07.",
-    "urgency": "low",
-    "actionNeeded": "Watch recording for full proceedings.",
-    "keyStakeholders": [
-      "Pittsburgh Public Schools Board"
-    ],
-    "evidenceBullets": [
-      {
-        "text": "Topics from title: Education. Full discussion available in the video recording.",
-        "sourceIds": [
-          "src-meeting-30-video"
-        ]
-      },
-      {
-        "text": "To read the full transcript: open the video on YouTube, then click “Show transcript” in the description panel.",
-        "sourceIds": [
-          "src-meeting-30-video"
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "id": "src-meeting-30-video",
-        "title": "Pittsburgh Public Schools — Pittsburgh Public Schools Board Meeting — 2026-12-07",
-        "url": "https://www.youtube.com/watch?v=9FJ-gbB-awo",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
-        "sourceType": "video",
-        "confidenceLevel": "high",
-        "speaker": "Pittsburgh Public Schools"
-      },
-      {
-        "id": "src-meeting-30-record",
-        "title": "Pittsburgh Public Schools Board Board Meeting — School Board Reorganization Meeting - December 7, 2026",
-        "url": "https://www.youtube.com/watch?v=9FJ-gbB-awo",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
-        "sourceType": "meeting_record",
-        "confidenceLevel": "high",
-        "agendaItem": "Board Meeting"
-      }
-    ],
-    "confidenceLevel": "low",
-    "importanceScore": 5,
-    "urgencyScore": 2,
-    "localRelevance": 6,
-    "influenceability": 3,
-    "displayHeadline": "Pittsburgh Public Schools Board Board Meeting — School Board Reorganization Meeting - December 7, 2026",
-    "oneLineSummary": "Pittsburgh Public Schools Board Board Meeting on 2026-12-07.",
-    "categoryTag": "Education",
-    "categoryColor": "#6b7280",
-    "keyStatOrQuote": "Pittsburgh Public Schools Board",
-    "strongestSourceLabel": "Pittsburgh Public Schools — Pittsburgh Public Schools Board Meeting — 2026-12-07",
-    "strongestSourceUrl": "https://www.youtube.com/watch?v=9FJ-gbB-awo",
-    "callToAction": "Attend next Pittsburgh Public Schools Board meeting",
-    "infographicCaption": "Pittsburgh Public Schools Board — 2026-12-07",
-    "date": "2026-12-07",
-    "relatedMeetingId": 30,
-    "feedbackOpportunity": false
-  },
-  {
-    "id": "news-28",
-    "headline": "In Elizabeth Forward, schools may close even as a data center promises a windfall",
+    "id": "news-26",
+    "headline": "PPS budget: Closing schools won’t close gap in finances",
     "governmentLevel": "local",
     "topicArea": "Education",
     "whyItMatters": "This development affects the Education sector in Pittsburgh.",
-    "whatChanged": "A proposed data center could balloon the Mon Valley school district’s stagnant budget. But it would come too late to save three schools amid enrollment dip. The post In Elizabeth Forward, schools may close even as a data center promises a windfall appeared first on Pittsburgh&#039;s Public Source . ",
+    "whatChanged": "According to a PPS release, without the sweep of closures and consolidations approved through the Future-Ready Facilities Plan, the district’s projected operating deficit would be nearly $7 million higher. The post PPS budget: Closing schools won’t close gap in finances appeared first on Pittsburgh&",
     "urgency": "medium",
     "actionNeeded": "Stay informed about this development.",
     "keyStakeholders": [
       "PublicSource",
-      "PITTSBURGH",
-      "ELIZABETH"
+      "PITTSBURGH"
     ],
     "evidenceBullets": [
       {
-        "text": "A proposed data center could balloon the Mon Valley school district’s stagnant budget.",
-        "sourceIds": [
-          "src-news-28"
-        ]
-      },
-      {
-        "text": "But it would come too late to save three schools amid enrollment dip.",
-        "sourceIds": [
-          "src-news-28"
-        ]
-      },
-      {
-        "text": "The post In Elizabeth Forward, schools may close even as a data center promises a windfall appeared first on Pittsburgh&#039;s Public Source.",
-        "sourceIds": [
-          "src-news-28"
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "id": "src-news-28",
-        "title": "In Elizabeth Forward, schools may close even as a data center promises a windfall",
-        "url": "https://www.publicsource.org/elizabeth-forward-school-closures-data-center/",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
-        "sourceType": "secondary",
-        "confidenceLevel": "medium",
-        "quote": "A proposed data center could balloon the Mon Valley school district’s stagnant budget. But it would come too late to save three schools amid enrollment dip. The post In Elizabeth Forward, schools may "
-      }
-    ],
-    "confidenceLevel": "medium",
-    "importanceScore": 6,
-    "urgencyScore": 3,
-    "localRelevance": 6,
-    "influenceability": 5,
-    "displayHeadline": "In Elizabeth Forward, schools may close even as a data center promises a windfall",
-    "oneLineSummary": "A proposed data center could balloon the Mon Valley school district’s stagnant budget. But it would come too late to sav",
-    "categoryTag": "Education",
-    "categoryColor": "#eab308",
-    "keyStatOrQuote": "A proposed data center could balloon the Mon Valley school district’s stagnant budget. But it would ",
-    "strongestSourceLabel": "PublicSource — 2026-12-07",
-    "strongestSourceUrl": "https://www.publicsource.org/elizabeth-forward-school-closures-data-center/",
-    "callToAction": "Read the full report",
-    "infographicCaption": "PublicSource — 2026-12-07",
-    "date": "2026-12-07",
-    "relatedNewsId": 28,
-    "feedbackOpportunity": false
-  },
-  {
-    "id": "news-26",
-    "headline": "Allegheny County, partners detail winter homeless shelter plans as temperatures drop",
-    "governmentLevel": "local",
-    "topicArea": "Government",
-    "whyItMatters": "Government decisions reported here directly affect Pittsburgh residents' services and policies.",
-    "whatChanged": "Allegheny County says everyone will have a place to sleep this winter. Almost 800 people were in emergency shelter as of Dec. 7. The post Allegheny County, partners detail winter homeless shelter plans as temperatures drop appeared first on Pittsburgh&#039;s Public Source . PublicSource is a nonprof",
-    "urgency": "high",
-    "actionNeeded": "Contact your elected officials if this policy affects you directly.",
-    "keyStakeholders": [
-      "PublicSource",
-      "PITTSBURGH",
-      "ALLEGHENY"
-    ],
-    "evidenceBullets": [
-      {
-        "text": "Allegheny County says everyone will have a place to sleep this winter.",
+        "text": "According to a PPS release, without the sweep of closures and consolidations approved through the Future-Ready Facilities Plan, the district’s projected operating deficit would be nearly $7 million higher.",
         "sourceIds": [
           "src-news-26"
         ]
       },
       {
-        "text": "Almost 800 people were in emergency shelter as of Dec.",
+        "text": "The post PPS budget: Closing schools won’t close gap in finances appeared first on Pittsburgh&#039;s Public Source.",
+        "sourceIds": [
+          "src-news-26"
+        ]
+      },
+      {
+        "text": "PublicSource is a nonprofit news organization serving the Pittsburgh region.",
         "sourceIds": [
           "src-news-26"
         ]
@@ -356,32 +167,95 @@
     "sources": [
       {
         "id": "src-news-26",
-        "title": "Allegheny County, partners detail winter homeless shelter plans as temperatures drop",
-        "url": "https://www.publicsource.org/allegheny-county-winter-homeless-shelter-plan/",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "title": "PPS budget: Closing schools won’t close gap in finances",
+        "url": "https://www.publicsource.org/pittsburgh-public-schools-2027-budget-deficit/",
+        "publishedDate": "2026-12-09",
+        "retrievedDate": "2026-12-10",
         "sourceType": "secondary",
         "confidenceLevel": "medium",
-        "quote": "Allegheny County says everyone will have a place to sleep this winter. Almost 800 people were in emergency shelter as of Dec. 7. The post Allegheny County, partners detail winter homeless shelter plan"
+        "quote": "According to a PPS release, without the sweep of closures and consolidations approved through the Future-Ready Facilities Plan, the district’s projected operating deficit would be nearly $7 million hi"
       }
     ],
     "confidenceLevel": "medium",
-    "importanceScore": 7,
-    "urgencyScore": 6,
+    "importanceScore": 6,
+    "urgencyScore": 3,
     "localRelevance": 6,
     "influenceability": 5,
-    "displayHeadline": "Allegheny County, partners detail winter homeless shelter plans as temperatures drop",
-    "oneLineSummary": "Allegheny County says everyone will have a place to sleep this winter. Almost 800 people were in emergency shelter as of",
-    "categoryTag": "Government",
-    "categoryColor": "#f97316",
-    "keyStatOrQuote": "Allegheny County says everyone will have a place to sleep this winter. Almost 800 people were in eme",
-    "strongestSourceLabel": "PublicSource — 2026-12-08",
-    "strongestSourceUrl": "https://www.publicsource.org/allegheny-county-winter-homeless-shelter-plan/",
-    "callToAction": "Contact your representative",
-    "infographicCaption": "PublicSource — 2026-12-08",
-    "date": "2026-12-08",
+    "displayHeadline": "PPS budget: Closing schools won’t close gap in finances",
+    "oneLineSummary": "According to a PPS release, without the sweep of closures and consolidations approved through the Future-Ready Facilitie",
+    "categoryTag": "Education",
+    "categoryColor": "#eab308",
+    "keyStatOrQuote": "According to a PPS release, without the sweep of closures and consolidations approved through the Fu",
+    "strongestSourceLabel": "PublicSource — 2026-12-09",
+    "strongestSourceUrl": "https://www.publicsource.org/pittsburgh-public-schools-2027-budget-deficit/",
+    "callToAction": "Read the full report",
+    "infographicCaption": "PublicSource — 2026-12-09",
+    "date": "2026-12-09",
     "relatedNewsId": 26,
-    "feedbackOpportunity": true
+    "feedbackOpportunity": false
+  },
+  {
+    "id": "news-28",
+    "headline": "E‑scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready",
+    "governmentLevel": "local",
+    "topicArea": "General",
+    "whyItMatters": "This development affects the General sector in Pittsburgh.",
+    "whatChanged": "\"Even if everyone intends to follow the rules, a momentary error can have serious consequences – particularly for pedestrians, bicyclists or scooter riders who are less protected.\" The post E‑scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready appeared first on Pitts",
+    "urgency": "low",
+    "actionNeeded": "Stay informed about this development.",
+    "keyStakeholders": [
+      "PublicSource",
+      "PITTSBURGH"
+    ],
+    "evidenceBullets": [
+      {
+        "text": "\"Even if everyone intends to follow the rules, a momentary error can have serious consequences – particularly for pedestrians, bicyclists or scooter riders who are less protected.\" The post E‑scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready appeared first on Pittsburgh&#039;s Public Source.",
+        "sourceIds": [
+          "src-news-28"
+        ]
+      },
+      {
+        "text": "PublicSource is a nonprofit news organization serving the Pittsburgh region.",
+        "sourceIds": [
+          "src-news-28"
+        ]
+      },
+      {
+        "text": "Visit www.publicsource.org to read more..",
+        "sourceIds": [
+          "src-news-28"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "src-news-28",
+        "title": "E‑scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready",
+        "url": "https://www.publicsource.org/pittsburgh-escooters-safety-traffic-intersections/",
+        "publishedDate": "2026-12-09",
+        "retrievedDate": "2026-12-10",
+        "sourceType": "secondary",
+        "confidenceLevel": "medium",
+        "quote": "\"Even if everyone intends to follow the rules, a momentary error can have serious consequences – particularly for pedestrians, bicyclists or scooter riders who are less protected.\" The post E‑scooters"
+      }
+    ],
+    "confidenceLevel": "medium",
+    "importanceScore": 4,
+    "urgencyScore": 3,
+    "localRelevance": 6,
+    "influenceability": 3,
+    "displayHeadline": "E‑scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready",
+    "oneLineSummary": "\"Even if everyone intends to follow the rules, a momentary error can have serious consequences – particularly for pedest",
+    "categoryTag": "General",
+    "categoryColor": "#6b7280",
+    "keyStatOrQuote": "\"Even if everyone intends to follow the rules, a momentary error can have serious consequences – par",
+    "strongestSourceLabel": "PublicSource — 2026-12-09",
+    "strongestSourceUrl": "https://www.publicsource.org/pittsburgh-escooters-safety-traffic-intersections/",
+    "callToAction": "Read the full report",
+    "infographicCaption": "PublicSource — 2026-12-09",
+    "date": "2026-12-09",
+    "relatedNewsId": 28,
+    "feedbackOpportunity": false
   },
   {
     "id": "dev-1",
@@ -416,8 +290,8 @@
         "id": "src-dev-1",
         "title": "Kelly Street Rezoning",
         "url": "https://engage.pittsburghpa.gov/kelly-street-rezoning",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Proposed by URA; rezoning from R1D-L to UI; future multiunit residential building planned; requires Planning Commission and City Council hearings; Development Activities Meeting held with Homewood Com"
@@ -437,7 +311,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/kelly-street-rezoning",
     "callToAction": "Stay informed",
     "infographicCaption": "Under Review — Kelly Street / Formosa Way (parcels 125-G-18 area)",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -474,8 +348,8 @@
         "id": "src-dev-2",
         "title": "Lower Hill District Housing RFP",
         "url": "https://www.ura.org/news/ura-to-advance-lower-hill-redevelopment-process",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "6.82 acres URA-owned land; public comment period open March 12 – April 7, 2026; URA Board vote on April 9, 2026; also includes Bedford Dwellings/Hill District mixed-income housing project (Trek Develo"
@@ -495,7 +369,7 @@
     "strongestSourceUrl": "https://www.ura.org/news/ura-to-advance-lower-hill-redevelopment-process",
     "callToAction": "Stay informed",
     "infographicCaption": "Open for Comment — Lower Hill District, Block A and Block C",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false,
     "feedbackDeadline": "2026-04-07"
   },
@@ -531,8 +405,8 @@
         "id": "src-dev-3",
         "title": "Pittsburgh Comprehensive Plan",
         "url": "https://engage.pittsburghpa.gov/pittsburgh-comprehensive-plan",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Two-year planning process; community-led engagement with consultant team; guided by 'Just Transition' and climate justice principles; covers 8 themes: welcoming community, safe city, youth, economic o"
@@ -552,7 +426,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/pittsburgh-comprehensive-plan",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Citywide",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -587,8 +461,8 @@
         "id": "src-dev-4",
         "title": "Implementing the Housing Needs Assessment – Zoning Reforms",
         "url": "https://engage.pittsburghpa.gov/implementing-housing-needs-assessment",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Minimum lot size legislation 2025-1579 passed and in effect citywide; future phases include comprehensive residential zoning code overhaul; inclusionary zoning (IZ) overlay currently active in Lawrenc"
@@ -608,7 +482,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/implementing-housing-needs-assessment",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Citywide",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -643,8 +517,8 @@
         "id": "src-dev-5",
         "title": "Mayor O'Connor Permitting Process Reform & Zoning Code Overhaul",
         "url": "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-O%E2%80%99Connor-Announces-Plans-for-City-Permitting-Process-Reform",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Announced March 9, 2026; executive order issued on mayor's first day requiring 60-day departmental review; first comprehensive zoning code rewrite in decades; Phase 1 actions being implemented Q1-Q2 2"
@@ -664,7 +538,7 @@
     "strongestSourceUrl": "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-O%E2%80%99Connor-Announces-Plans-for-City-Permitting-Process-Reform",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Citywide",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -700,8 +574,8 @@
         "id": "src-dev-6",
         "title": "California Ave. Bridge Rehabilitation Project",
         "url": "https://engage.pittsburghpa.gov/california-ave-bridge-rehabilitation-project",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Bridge built 1928; eligible for National Register of Historic Places (Criterion C); community meeting held July 24, 2025; federal FHWA and PennDOT District 11-0 cooperation; consultants: MS Consultant"
@@ -721,7 +595,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/california-ave-bridge-rehabilitation-project",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — California Avenue (Robert McAfee Bridge)",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -757,8 +631,8 @@
         "id": "src-dev-7",
         "title": "Frankstown Avenue Signal Improvements",
         "url": "https://engage.pittsburghpa.gov/frankstown-avenue-signal-improvements",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Federal CMAQ grant of ~$4.3 million; construction began January 2026; 9 intersections in scope; part of 2022 Homewood Mobility Plan; DOMI lead; signal replacements at Murtland, Lang, Homewood, Collier"
@@ -778,7 +652,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/frankstown-avenue-signal-improvements",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Frankstown Avenue, Murtland Ave to Blackadore St",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -814,8 +688,8 @@
         "id": "src-dev-8",
         "title": "Liberty Avenue Highway Safety Improvement Project",
         "url": "https://engage.pittsburghpa.gov/liberty-avenue-highway-safety-improvement-project",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "HSIP (Federal Highway Safety Improvement Program) funded; full signal replacement at 6 intersections; new signal at 27th St; RRFB conversion at 17th St; part of Strip District Mobility Plan; also coor"
@@ -835,7 +709,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/liberty-avenue-highway-safety-improvement-project",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Liberty Avenue, Strip District (17th St to 32nd St)",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -871,8 +745,8 @@
         "id": "src-dev-9",
         "title": "Brighton Heights, California & Termon Intersection Improvement",
         "url": "https://engage.pittsburghpa.gov/brighton-heights-california-termon-intersection-improvement",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "9 crashes 2020-2024 (4 serious injury, 1 pedestrian injury); PRT Route 13 serves this intersection (~32 boardings/weekday); dominant crash type: 'angle' (turning/yielding behavior); project will produ"
@@ -892,7 +766,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/brighton-heights-california-termon-intersection-improvement",
     "callToAction": "Stay informed",
     "infographicCaption": "Open Projects (Seeking Feedback) — Brighton Heights Blvd / California Ave / Termon Ave",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -928,8 +802,8 @@
         "id": "src-dev-10",
         "title": "Penn Plaza Block B (Pennley Park South)",
         "url": "https://engage.pittsburghpa.gov/penn-plaza-block-b",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Developer: LG Realty Advisors, Inc.; privately-owned development (City role is zoning compliance review and engagement facilitation); Block A (Whole Foods) completed 2022; Block C (Enright Park renova"
@@ -949,7 +823,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/penn-plaza-block-b",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Penn Plaza site, East Liberty",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -985,8 +859,8 @@
         "id": "src-dev-11",
         "title": "Bloomfield Bridge Rehabilitation",
         "url": "https://engage.pittsburghpa.gov/bloomfield-bridge",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Largest deck-area bridge in Pittsburgh; spans East Busway and railroad lines; emergency maintenance (expansion joint seals) completed fall 2025; full rehabilitation in planning phase; DOMI lead; work "
@@ -1006,7 +880,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/bloomfield-bridge",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Bloomfield Bridge (Bloomfield neighborhood)",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1042,8 +916,8 @@
         "id": "src-dev-12",
         "title": "Serpentine Drive Wall Repair & Access Conversion",
         "url": "https://engage.pittsburghpa.gov/serpentine-drive",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Wall collapsed in 2019; ~265 feet of masonry wall replacement/repair; architectural treatment to replicate original stone masonry aesthetics; proposes closure to motor vehicles permanently; 60-day pub"
@@ -1063,7 +937,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/serpentine-drive",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Serpentine Drive, Schenley Park",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1099,8 +973,8 @@
         "id": "src-dev-13",
         "title": "Warrington Recreation Center Renovation",
         "url": "https://engage.pittsburghpa.gov/warrington-recreation-center",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Funded by Redevelopment Assistance Capital Program (RACP) grants and local dollars; key features: recording studio, elevator (ADA), new playground, outdoor basketball court; Department of Public Works"
@@ -1120,7 +994,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/warrington-recreation-center",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Warrington Recreation Center",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1155,8 +1029,8 @@
         "id": "src-dev-14",
         "title": "Vision Zero – Traffic Safety Program",
         "url": "https://engage.pittsburghpa.gov/vision-zero",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Formally adopted 2024; Mayor Gainey's 2024 budget nearly doubled traffic safety capital investment; sub-programs include: Neighborhood Traffic Calming, Safe Routes to School, Automated Red Light Enfor"
@@ -1176,7 +1050,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/vision-zero",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Citywide",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1212,8 +1086,8 @@
         "id": "src-dev-15",
         "title": "Vending Program Rules & Regulations",
         "url": "https://engage.pittsburghpa.gov/vending-program",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Legislation passed November 18, 2025; signed by Mayor Gainey November 19, 2025; Ordinances 34 and 35; amended Zoning Code and Chapter 719 (Vendors and Peddlers); final rules/regulations publication ta"
@@ -1233,7 +1107,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/vending-program",
     "callToAction": "Stay informed",
     "infographicCaption": "Open Projects (Seeking Feedback) — Citywide",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false,
     "feedbackDeadline": "2026-03-12"
   },
@@ -1269,8 +1143,8 @@
         "id": "src-dev-16",
         "title": "Historic Preservation Program",
         "url": "https://engage.pittsburghpa.gov/historic-preservation-program",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Guided by PreservePGH (2012); ongoing Architectural Inventory Project (surveys since 2014); new design guidelines contract approved March 2026 for Mexican War Streets and Manchester Historic Districts"
@@ -1290,7 +1164,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/historic-preservation-program",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Citywide",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1326,8 +1200,8 @@
         "id": "src-dev-17",
         "title": "South Side Park Project",
         "url": "https://engage.pittsburghpa.gov/south-side-park-project",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Phase 1 ongoing; stormwater r-tanks installed in coordination with Pittsburgh Water (PWSA); public art project funded by Percent for Art program; City Council Resolution 2026-0177 authorized Pittsburg"
@@ -1347,7 +1221,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/south-side-park-project",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — South Side Park",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1382,8 +1256,8 @@
         "id": "src-dev-18",
         "title": "Safe Routes to School Program",
         "url": "https://engage.pittsburghpa.gov/safe-routes-to-school",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Ongoing annual program; DOMI lead; combines engineering improvements (crosswalks, signage, sidewalks) with education and encouragement; part of Vision Zero safe systems approach; updated January 2026"
@@ -1403,7 +1277,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/safe-routes-to-school",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Citywide (school corridors)",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1438,8 +1312,8 @@
         "id": "src-dev-19",
         "title": "Pittsburgh Regional Disparity Study",
         "url": "https://engage.pittsburghpa.gov/pittsburgh-regional-disparity-study",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Citywide procurement disparity analysis; examines race, ethnicity, and gender-based disparities in city contracting; will inform MBE/WBE program policies; findings will guide equitable contracting req"
@@ -1459,7 +1333,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/pittsburgh-regional-disparity-study",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Citywide",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1495,8 +1369,8 @@
         "id": "src-dev-20",
         "title": "Allegheny Riverfront Park Restoration",
         "url": "https://engage.pittsburghpa.gov/allegheny-riverfront-park",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "Total project cost: $6.3 million; partners: Riverlife, City of Pittsburgh, Pittsburgh Cultural Trust; designer: Michael Van Valkenburgh Associates + LaQuatra Bonci Associates; construction anticipated"
@@ -1516,7 +1390,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/allegheny-riverfront-park",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Allegheny Riverfront Park (between 6th, 7th, and 9th Street Bridges)",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1552,8 +1426,8 @@
         "id": "src-dev-21",
         "title": "Westinghouse Park Master Plan",
         "url": "https://engage.pittsburghpa.gov/westinghouse-park",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high",
         "quote": "10.2-acre park; partnership between Westinghouse Park 2nd Century Coalition and Point Breeze North Development Corporation; funded by URA Neighborhood Initiative program grant and private funder; fina"
@@ -1573,7 +1447,7 @@
     "strongestSourceUrl": "https://engage.pittsburghpa.gov/westinghouse-park",
     "callToAction": "Stay informed",
     "infographicCaption": "Active — Westinghouse Park",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
@@ -1602,9 +1476,9 @@
       {
         "id": "src-dev-22",
         "title": "In Progress",
-        "url": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#403a2f2e292e27003029343433223532272830216e272f36",
-        "publishedDate": "2026-12-08",
-        "retrievedDate": "2026-12-08",
+        "url": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#3943565750575e7949504d4d4a5b4c4b5e514958175e564f",
+        "publishedDate": "2026-12-10",
+        "retrievedDate": "2026-12-10",
         "sourceType": "government_document",
         "confidenceLevel": "high"
       }
@@ -1620,116 +1494,67 @@
     "categoryColor": "#eab308",
     "keyStatOrQuote": "The Department of City Planning is reviewing a proposal for a new mixed-use building in the Central ",
     "strongestSourceLabel": "EngagePGH",
-    "strongestSourceUrl": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#403a2f2e292e27003029343433223532272830216e272f36",
+    "strongestSourceUrl": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#3943565750575e7949504d4d4a5b4c4b5e514958175e564f",
     "callToAction": "Stay informed",
     "infographicCaption": "Under Review — Pittsburgh",
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "feedbackOpportunity": false
   },
   {
-    "id": "meeting-19",
-    "headline": "Pittsburgh Commission on Human Relations (CHR) Regular Meeting — Pittsburgh Commission on Human Relations Meeting - 12/7/26",
+    "id": "news-27",
+    "headline": "Pa. can curb measles without overruling parents",
     "governmentLevel": "local",
-    "topicArea": "Local Government",
-    "whyItMatters": "Decisions by Pittsburgh Commission on Human Relations (CHR) affect city services and policy.",
-    "whatChanged": "Pittsburgh Commission on Human Relations (CHR) held Regular Meeting on 2026-12-07.",
-    "urgency": "low",
-    "actionNeeded": "Watch recording for full proceedings.",
+    "topicArea": "Development/Housing",
+    "whyItMatters": "This development affects the Development/Housing sector in Pittsburgh.",
+    "whatChanged": "For infectious disease outbreaks like measles, there is something greater at stake than individual choice. We must consider the health of the entire population. The post Pa. can curb measles without overruling parents appeared first on Pittsburgh&#039;s Public Source . PublicSource is a nonprofit ne",
+    "urgency": "medium",
+    "actionNeeded": "Stay informed about this development.",
     "keyStakeholders": [
-      "Pittsburgh Commission on Human Relations (CHR)"
+      "PublicSource",
+      "PITTSBURGH"
     ],
-    "evidenceBullets": [],
-    "sources": [
+    "evidenceBullets": [
       {
-        "id": "src-meeting-19-video",
-        "title": "Pittsburgh Government Channel — Pittsburgh Commission on Human Relations (CHR) Meeting — 2026-12-07",
-        "url": "https://www.youtube.com/watch?v=t-hjY7-rkRU",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
-        "sourceType": "video",
-        "confidenceLevel": "high",
-        "speaker": "Pittsburgh Government Channel"
+        "text": "For infectious disease outbreaks like measles, there is something greater at stake than individual choice.",
+        "sourceIds": [
+          "src-news-27"
+        ]
       },
       {
-        "id": "src-meeting-19-record",
-        "title": "Pittsburgh Commission on Human Relations (CHR) Regular Meeting — Pittsburgh Commission on Human Relations Meeting - 12/7/26",
-        "url": "https://www.youtube.com/watch?v=t-hjY7-rkRU",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
-        "sourceType": "meeting_record",
-        "confidenceLevel": "high",
-        "agendaItem": "Regular Meeting"
+        "text": "We must consider the health of the entire population.",
+        "sourceIds": [
+          "src-news-27"
+        ]
       }
     ],
-    "confidenceLevel": "low",
-    "importanceScore": 5,
-    "urgencyScore": 2,
-    "localRelevance": 6,
-    "influenceability": 3,
-    "displayHeadline": "Pittsburgh Commission on Human Relations (CHR) Regular Meeting — Pittsburgh Commission on Human Relations Meeting - 12/7/26",
-    "oneLineSummary": "Pittsburgh Commission on Human Relations (CHR) Regular Meeting on 2026-12-07.",
-    "categoryTag": "Local Government",
-    "categoryColor": "#6b7280",
-    "keyStatOrQuote": "Pittsburgh Commission on Human Relations (CHR)",
-    "strongestSourceLabel": "Pittsburgh Government Channel — Pittsburgh Commission on Human Relations (CHR) Meeting — 2026-12-07",
-    "strongestSourceUrl": "https://www.youtube.com/watch?v=t-hjY7-rkRU",
-    "callToAction": "Attend next Pittsburgh Commission on Human Relations (CHR) meeting",
-    "infographicCaption": "Pittsburgh Commission on Human Relations (CHR) — 2026-12-07",
-    "date": "2026-12-07",
-    "relatedMeetingId": 19,
-    "feedbackOpportunity": false
-  },
-  {
-    "id": "meeting-20",
-    "headline": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Post-Agenda - 12/7/26",
-    "governmentLevel": "local",
-    "topicArea": "City Governance",
-    "whyItMatters": "Decisions by Pittsburgh City Council affect city services and policy.",
-    "whatChanged": "Pittsburgh City Council held Regular Meeting on 2026-12-07.",
-    "urgency": "low",
-    "actionNeeded": "Watch recording for full proceedings.",
-    "keyStakeholders": [
-      "Pittsburgh City Council"
-    ],
-    "evidenceBullets": [],
     "sources": [
       {
-        "id": "src-meeting-20-video",
-        "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-07",
-        "url": "https://www.youtube.com/watch?v=g_EWsPaQzaU",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
-        "sourceType": "video",
-        "confidenceLevel": "high",
-        "speaker": "City Channel Pittsburgh"
-      },
-      {
-        "id": "src-meeting-20-record",
-        "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Post-Agenda - 12/7/26",
-        "url": "https://www.youtube.com/watch?v=g_EWsPaQzaU",
-        "publishedDate": "2026-12-07",
-        "retrievedDate": "2026-12-08",
-        "sourceType": "meeting_record",
-        "confidenceLevel": "high",
-        "agendaItem": "Regular Meeting"
+        "id": "src-news-27",
+        "title": "Pa. can curb measles without overruling parents",
+        "url": "https://www.publicsource.org/pennsylvania-measles-vaccine-exemptions-proposal/",
+        "publishedDate": "2026-12-09",
+        "retrievedDate": "2026-12-10",
+        "sourceType": "secondary",
+        "confidenceLevel": "medium",
+        "quote": "For infectious disease outbreaks like measles, there is something greater at stake than individual choice. We must consider the health of the entire population. The post Pa. can curb measles without o"
       }
     ],
-    "confidenceLevel": "low",
-    "importanceScore": 5,
-    "urgencyScore": 2,
+    "confidenceLevel": "medium",
+    "importanceScore": 7,
+    "urgencyScore": 3,
     "localRelevance": 6,
-    "influenceability": 3,
-    "displayHeadline": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Post-Agenda - 12/7/26",
-    "oneLineSummary": "Pittsburgh City Council Regular Meeting on 2026-12-07.",
-    "categoryTag": "City Governance",
-    "categoryColor": "#6b7280",
-    "keyStatOrQuote": "Pittsburgh City Council",
-    "strongestSourceLabel": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-07",
-    "strongestSourceUrl": "https://www.youtube.com/watch?v=g_EWsPaQzaU",
-    "callToAction": "Attend next Pittsburgh City Council meeting",
-    "infographicCaption": "Pittsburgh City Council — 2026-12-07",
-    "date": "2026-12-07",
-    "relatedMeetingId": 20,
+    "influenceability": 6,
+    "displayHeadline": "Pa. can curb measles without overruling parents",
+    "oneLineSummary": "For infectious disease outbreaks like measles, there is something greater at stake than individual choice. We must consi",
+    "categoryTag": "Development/Housing",
+    "categoryColor": "#eab308",
+    "keyStatOrQuote": "For infectious disease outbreaks like measles, there is something greater at stake than individual c",
+    "strongestSourceLabel": "PublicSource — 2026-12-09",
+    "strongestSourceUrl": "https://www.publicsource.org/pennsylvania-measles-vaccine-exemptions-proposal/",
+    "callToAction": "Read the full report",
+    "infographicCaption": "PublicSource — 2026-12-09",
+    "date": "2026-12-09",
+    "relatedNewsId": 27,
     "feedbackOpportunity": false
   }
 ]
