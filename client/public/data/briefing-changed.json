@@ -1,6 +1,135 @@
 [
   {
+    "id": "meeting-21",
+    "headline": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Tentative Line-Item Vote on 2027 Budget - 12/15/26",
+    "governmentLevel": "local",
+    "topicArea": "City Governance",
+    "whyItMatters": "Decisions by Pittsburgh City Council affect city services and policy.",
+    "whatChanged": "Pittsburgh City Council held Regular Meeting on 2026-12-15.",
+    "urgency": "low",
+    "actionNeeded": "Watch recording for full proceedings.",
+    "keyStakeholders": [
+      "Pittsburgh City Council"
+    ],
+    "evidenceBullets": [
+      {
+        "text": "Topics from title: Budget, Legislation. Full discussion available in the video recording.",
+        "sourceIds": [
+          "src-meeting-21-video"
+        ]
+      },
+      {
+        "text": "To read the full transcript: open the video on YouTube, then click “Show transcript” in the description panel.",
+        "sourceIds": [
+          "src-meeting-21-video"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "src-meeting-21-video",
+        "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-15",
+        "url": "https://www.youtube.com/watch?v=yAbvVdyFfF0",
+        "publishedDate": "2026-12-15",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "video",
+        "confidenceLevel": "high",
+        "speaker": "City Channel Pittsburgh"
+      },
+      {
+        "id": "src-meeting-21-record",
+        "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Tentative Line-Item Vote on 2027 Budget - 12/15/26",
+        "url": "https://www.youtube.com/watch?v=yAbvVdyFfF0",
+        "publishedDate": "2026-12-15",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "meeting_record",
+        "confidenceLevel": "high",
+        "agendaItem": "Regular Meeting"
+      }
+    ],
+    "confidenceLevel": "low",
+    "importanceScore": 5,
+    "urgencyScore": 2,
+    "localRelevance": 6,
+    "influenceability": 3,
+    "displayHeadline": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Tentative Line-Item Vote on 2027 Budget - 12/15/26",
+    "oneLineSummary": "Pittsburgh City Council Regular Meeting on 2026-12-15.",
+    "categoryTag": "City Governance",
+    "categoryColor": "#6b7280",
+    "keyStatOrQuote": "Pittsburgh City Council",
+    "strongestSourceLabel": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-15",
+    "strongestSourceUrl": "https://www.youtube.com/watch?v=yAbvVdyFfF0",
+    "callToAction": "Attend next Pittsburgh City Council meeting",
+    "infographicCaption": "Pittsburgh City Council — 2026-12-15",
+    "date": "2026-12-15",
+    "relatedMeetingId": 21,
+    "feedbackOpportunity": false
+  },
+  {
     "id": "news-26",
+    "headline": "DA quiet, so far, in homicide of immigrant Daphy Michel after ICE release",
+    "governmentLevel": "local",
+    "topicArea": "General",
+    "whyItMatters": "This development affects the General sector in Pittsburgh.",
+    "whatChanged": "As the family of the deceased Charleroi resident and Haitian national prepares to sue, District Attorney Stephen Zappala’s office must weigh a number of factors after a homicide ruling. The post DA quiet, so far, in homicide of immigrant Daphy Michel after ICE release appeared first on Pittsburgh&#0",
+    "urgency": "low",
+    "actionNeeded": "Stay informed about this development.",
+    "keyStakeholders": [
+      "PublicSource",
+      "PITTSBURGH"
+    ],
+    "evidenceBullets": [
+      {
+        "text": "As the family of the deceased Charleroi resident and Haitian national prepares to sue, District Attorney Stephen Zappala’s office must weigh a number of factors after a homicide ruling.",
+        "sourceIds": [
+          "src-news-26"
+        ]
+      },
+      {
+        "text": "The post DA quiet, so far, in homicide of immigrant Daphy Michel after ICE release appeared first on Pittsburgh&#039;s Public Source.",
+        "sourceIds": [
+          "src-news-26"
+        ]
+      },
+      {
+        "text": "PublicSource is a nonprofit news organization serving the Pittsburgh region.",
+        "sourceIds": [
+          "src-news-26"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "src-news-26",
+        "title": "DA quiet, so far, in homicide of immigrant Daphy Michel after ICE release",
+        "url": "https://www.publicsource.org/pittsburgh-haitian-immigrant-death-da-charges-lawsuit/",
+        "publishedDate": "2026-12-16",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "secondary",
+        "confidenceLevel": "medium",
+        "quote": "As the family of the deceased Charleroi resident and Haitian national prepares to sue, District Attorney Stephen Zappala’s office must weigh a number of factors after a homicide ruling. The post DA qu"
+      }
+    ],
+    "confidenceLevel": "medium",
+    "importanceScore": 4,
+    "urgencyScore": 3,
+    "localRelevance": 6,
+    "influenceability": 3,
+    "displayHeadline": "DA quiet, so far, in homicide of immigrant Daphy Michel after ICE release",
+    "oneLineSummary": "As the family of the deceased Charleroi resident and Haitian national prepares to sue, District Attorney Stephen Zappala",
+    "categoryTag": "General",
+    "categoryColor": "#6b7280",
+    "keyStatOrQuote": "As the family of the deceased Charleroi resident and Haitian national prepares to sue, District Atto",
+    "strongestSourceLabel": "PublicSource — 2026-12-16",
+    "strongestSourceUrl": "https://www.publicsource.org/pittsburgh-haitian-immigrant-death-da-charges-lawsuit/",
+    "callToAction": "Read the full report",
+    "infographicCaption": "PublicSource — 2026-12-16",
+    "date": "2026-12-16",
+    "relatedNewsId": 26,
+    "feedbackOpportunity": false
+  },
+  {
+    "id": "news-27",
     "headline": "City Council moves to increase affordable housing funding in 2027 budget",
     "governmentLevel": "local",
     "topicArea": "Government/Budget",
@@ -17,25 +146,25 @@
       {
         "text": "Councilor Erika Strassburger said the decision to further draw from the city’s reserve fund \"cuts against everything I’ve been working toward” during her tenure as council’s budget chair, but she will seek cost-saving measures in the new year.",
         "sourceIds": [
-          "src-news-26"
+          "src-news-27"
         ]
       },
       {
         "text": "The post City Council moves to increase affordable housing funding in 2027 budget appeared first on Pittsburgh&#039;s Public Source.",
         "sourceIds": [
-          "src-news-26"
+          "src-news-27"
         ]
       },
       {
         "text": "PublicSource is a nonprofit news organization serving the Pittsburgh region.",
         "sourceIds": [
-          "src-news-26"
+          "src-news-27"
         ]
       }
     ],
     "sources": [
       {
-        "id": "src-news-26",
+        "id": "src-news-27",
         "title": "City Council moves to increase affordable housing funding in 2027 budget",
         "url": "https://www.publicsource.org/pittsburgh-council-2027-budget-amendments-housing-fund/",
         "publishedDate": "2026-12-15",
@@ -60,11 +189,11 @@
     "callToAction": "Contact your representative",
     "infographicCaption": "PublicSource — 2026-12-15",
     "date": "2026-12-15",
-    "relatedNewsId": 26,
+    "relatedNewsId": 27,
     "feedbackOpportunity": true
   },
   {
-    "id": "news-27",
+    "id": "news-28",
     "headline": "Steel firm tapped for $42M piece of ALCOSAN contract has thin public track record",
     "governmentLevel": "local",
     "topicArea": "General",
@@ -81,25 +210,25 @@
       {
         "text": "The sewer agency’s $1 billion Ohio River Tunnel project meets diverse contracting goals by leaning heavily on a company with a history of much smaller jobs.",
         "sourceIds": [
-          "src-news-27"
+          "src-news-28"
         ]
       },
       {
         "text": "The project has spurred a push for more inclusion of minority-owned firms.",
         "sourceIds": [
-          "src-news-27"
+          "src-news-28"
         ]
       },
       {
         "text": "The post Steel firm tapped for $42M piece of ALCOSAN contract has thin public track record appeared first on Pittsburgh&#039;s Public Source.",
         "sourceIds": [
-          "src-news-27"
+          "src-news-28"
         ]
       }
     ],
     "sources": [
       {
-        "id": "src-news-27",
+        "id": "src-news-28",
         "title": "Steel firm tapped for $42M piece of ALCOSAN contract has thin public track record",
         "url": "https://www.publicsource.org/alcosan-ohio-river-tunnel-madura-steel-contract/",
         "publishedDate": "2026-12-15",
@@ -124,7 +253,7 @@
     "callToAction": "Read the full report",
     "infographicCaption": "PublicSource — 2026-12-15",
     "date": "2026-12-15",
-    "relatedNewsId": 27,
+    "relatedNewsId": 28,
     "feedbackOpportunity": false
   },
   {
@@ -1346,7 +1475,7 @@
       {
         "id": "src-dev-22",
         "title": "In Progress",
-        "url": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#740e1b1a1d1a1334041d000007160106131c04155a131b02",
+        "url": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#f18b9e9f989f96b1819885858293848396998190df969e87",
         "publishedDate": "2026-12-16",
         "retrievedDate": "2026-12-16",
         "sourceType": "government_document",
@@ -1364,10 +1493,169 @@
     "categoryColor": "#eab308",
     "keyStatOrQuote": "The Department of City Planning is reviewing a proposal for a new mixed-use building in the Central ",
     "strongestSourceLabel": "EngagePGH",
-    "strongestSourceUrl": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#740e1b1a1d1a1334041d000007160106131c04155a131b02",
+    "strongestSourceUrl": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#f18b9e9f989f96b1819885858293848396998190df969e87",
     "callToAction": "Stay informed",
     "infographicCaption": "Under Review — Pittsburgh",
     "date": "2026-12-16",
+    "feedbackOpportunity": false
+  },
+  {
+    "id": "meeting-19",
+    "headline": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Standing Committees - 12/16/26",
+    "governmentLevel": "local",
+    "topicArea": "City Governance",
+    "whyItMatters": "Decisions by Pittsburgh City Council affect city services and policy.",
+    "whatChanged": "Pittsburgh City Council held Regular Meeting on 2026-12-16.",
+    "urgency": "low",
+    "actionNeeded": "Watch recording for full proceedings.",
+    "keyStakeholders": [
+      "Pittsburgh City Council"
+    ],
+    "evidenceBullets": [],
+    "sources": [
+      {
+        "id": "src-meeting-19-video",
+        "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-16",
+        "url": "https://www.youtube.com/watch?v=AKXuyzaSRIU",
+        "publishedDate": "2026-12-16",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "video",
+        "confidenceLevel": "high",
+        "speaker": "City Channel Pittsburgh"
+      },
+      {
+        "id": "src-meeting-19-record",
+        "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Standing Committees - 12/16/26",
+        "url": "https://www.youtube.com/watch?v=AKXuyzaSRIU",
+        "publishedDate": "2026-12-16",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "meeting_record",
+        "confidenceLevel": "high",
+        "agendaItem": "Regular Meeting"
+      }
+    ],
+    "confidenceLevel": "low",
+    "importanceScore": 5,
+    "urgencyScore": 2,
+    "localRelevance": 6,
+    "influenceability": 3,
+    "displayHeadline": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Standing Committees - 12/16/26",
+    "oneLineSummary": "Pittsburgh City Council Regular Meeting on 2026-12-16.",
+    "categoryTag": "City Governance",
+    "categoryColor": "#6b7280",
+    "keyStatOrQuote": "Pittsburgh City Council",
+    "strongestSourceLabel": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-16",
+    "strongestSourceUrl": "https://www.youtube.com/watch?v=AKXuyzaSRIU",
+    "callToAction": "Attend next Pittsburgh City Council meeting",
+    "infographicCaption": "Pittsburgh City Council — 2026-12-16",
+    "date": "2026-12-16",
+    "relatedMeetingId": 19,
+    "feedbackOpportunity": false
+  },
+  {
+    "id": "meeting-20",
+    "headline": "City of Pittsburgh LGBTQIA+ Commission Regular Meeting — LGBTQIA+ Commission Meeting - 12/15/26",
+    "governmentLevel": "local",
+    "topicArea": "Local Government",
+    "whyItMatters": "Decisions by City of Pittsburgh LGBTQIA+ Commission affect city services and policy.",
+    "whatChanged": "City of Pittsburgh LGBTQIA+ Commission held Regular Meeting on 2026-12-15.",
+    "urgency": "low",
+    "actionNeeded": "Watch recording for full proceedings.",
+    "keyStakeholders": [
+      "City of Pittsburgh LGBTQIA+ Commission"
+    ],
+    "evidenceBullets": [],
+    "sources": [
+      {
+        "id": "src-meeting-20-video",
+        "title": "City Channel Pittsburgh — City of Pittsburgh LGBTQIA+ Commission Meeting — 2026-12-15",
+        "url": "https://www.youtube.com/watch?v=UlqGu2fu9Ss",
+        "publishedDate": "2026-12-15",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "video",
+        "confidenceLevel": "high",
+        "speaker": "City Channel Pittsburgh"
+      },
+      {
+        "id": "src-meeting-20-record",
+        "title": "City of Pittsburgh LGBTQIA+ Commission Regular Meeting — LGBTQIA+ Commission Meeting - 12/15/26",
+        "url": "https://www.youtube.com/watch?v=UlqGu2fu9Ss",
+        "publishedDate": "2026-12-15",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "meeting_record",
+        "confidenceLevel": "high",
+        "agendaItem": "Regular Meeting"
+      }
+    ],
+    "confidenceLevel": "low",
+    "importanceScore": 5,
+    "urgencyScore": 2,
+    "localRelevance": 6,
+    "influenceability": 3,
+    "displayHeadline": "City of Pittsburgh LGBTQIA+ Commission Regular Meeting — LGBTQIA+ Commission Meeting - 12/15/26",
+    "oneLineSummary": "City of Pittsburgh LGBTQIA+ Commission Regular Meeting on 2026-12-15.",
+    "categoryTag": "Local Government",
+    "categoryColor": "#6b7280",
+    "keyStatOrQuote": "City of Pittsburgh LGBTQIA+ Commission",
+    "strongestSourceLabel": "City Channel Pittsburgh — City of Pittsburgh LGBTQIA+ Commission Meeting — 2026-12-15",
+    "strongestSourceUrl": "https://www.youtube.com/watch?v=UlqGu2fu9Ss",
+    "callToAction": "Attend next City of Pittsburgh LGBTQIA+ Commission meeting",
+    "infographicCaption": "City of Pittsburgh LGBTQIA+ Commission — 2026-12-15",
+    "date": "2026-12-15",
+    "relatedMeetingId": 20,
+    "feedbackOpportunity": false
+  },
+  {
+    "id": "meeting-22",
+    "headline": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Regular Meeting - 12/15/26",
+    "governmentLevel": "local",
+    "topicArea": "City Governance",
+    "whyItMatters": "Decisions by Pittsburgh City Council affect city services and policy.",
+    "whatChanged": "Pittsburgh City Council held Regular Meeting on 2026-12-15.",
+    "urgency": "low",
+    "actionNeeded": "Watch recording for full proceedings.",
+    "keyStakeholders": [
+      "Pittsburgh City Council"
+    ],
+    "evidenceBullets": [],
+    "sources": [
+      {
+        "id": "src-meeting-22-video",
+        "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-15",
+        "url": "https://www.youtube.com/watch?v=8iXswsO6IDo",
+        "publishedDate": "2026-12-15",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "video",
+        "confidenceLevel": "high",
+        "speaker": "City Channel Pittsburgh"
+      },
+      {
+        "id": "src-meeting-22-record",
+        "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Regular Meeting - 12/15/26",
+        "url": "https://www.youtube.com/watch?v=8iXswsO6IDo",
+        "publishedDate": "2026-12-15",
+        "retrievedDate": "2026-12-16",
+        "sourceType": "meeting_record",
+        "confidenceLevel": "high",
+        "agendaItem": "Regular Meeting"
+      }
+    ],
+    "confidenceLevel": "low",
+    "importanceScore": 5,
+    "urgencyScore": 2,
+    "localRelevance": 6,
+    "influenceability": 3,
+    "displayHeadline": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Regular Meeting - 12/15/26",
+    "oneLineSummary": "Pittsburgh City Council Regular Meeting on 2026-12-15.",
+    "categoryTag": "City Governance",
+    "categoryColor": "#6b7280",
+    "keyStatOrQuote": "Pittsburgh City Council",
+    "strongestSourceLabel": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-15",
+    "strongestSourceUrl": "https://www.youtube.com/watch?v=8iXswsO6IDo",
+    "callToAction": "Attend next Pittsburgh City Council meeting",
+    "infographicCaption": "Pittsburgh City Council — 2026-12-15",
+    "date": "2026-12-15",
+    "relatedMeetingId": 22,
     "feedbackOpportunity": false
   }
 ]

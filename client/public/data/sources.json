@@ -1,6 +1,36 @@
 [
   {
+    "id": "src-meeting-21-video",
+    "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-15",
+    "url": "https://www.youtube.com/watch?v=yAbvVdyFfF0",
+    "publishedDate": "2026-12-15",
+    "retrievedDate": "2026-12-16",
+    "sourceType": "video",
+    "confidenceLevel": "high",
+    "speaker": "City Channel Pittsburgh"
+  },
+  {
+    "id": "src-meeting-21-record",
+    "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Tentative Line-Item Vote on 2027 Budget - 12/15/26",
+    "url": "https://www.youtube.com/watch?v=yAbvVdyFfF0",
+    "publishedDate": "2026-12-15",
+    "retrievedDate": "2026-12-16",
+    "sourceType": "meeting_record",
+    "confidenceLevel": "high",
+    "agendaItem": "Regular Meeting"
+  },
+  {
     "id": "src-news-26",
+    "title": "DA quiet, so far, in homicide of immigrant Daphy Michel after ICE release",
+    "url": "https://www.publicsource.org/pittsburgh-haitian-immigrant-death-da-charges-lawsuit/",
+    "publishedDate": "2026-12-16",
+    "retrievedDate": "2026-12-16",
+    "sourceType": "secondary",
+    "confidenceLevel": "medium",
+    "quote": "As the family of the deceased Charleroi resident and Haitian national prepares to sue, District Attorney Stephen Zappala’s office must weigh a number of factors after a homicide ruling. The post DA qu"
+  },
+  {
+    "id": "src-news-27",
     "title": "City Council moves to increase affordable housing funding in 2027 budget",
     "url": "https://www.publicsource.org/pittsburgh-council-2027-budget-amendments-housing-fund/",
     "publishedDate": "2026-12-15",
@@ -150,7 +180,7 @@
     "agendaItem": "Legislative Meeting"
   },
   {
-    "id": "src-news-27",
+    "id": "src-news-28",
     "title": "Steel firm tapped for $42M piece of ALCOSAN contract has thin public track record",
     "url": "https://www.publicsource.org/alcosan-ohio-river-tunnel-madura-steel-contract/",
     "publishedDate": "2026-12-15",
@@ -372,7 +402,7 @@
   {
     "id": "src-dev-22",
     "title": "In Progress",
-    "url": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#740e1b1a1d1a1334041d000007160106131c04155a131b02",
+    "url": "https://engage.pittsburghpa.gov/cdn-cgi/l/email-protection#f18b9e9f989f96b1819885858293848396998190df969e87",
     "publishedDate": "2026-12-16",
     "retrievedDate": "2026-12-16",
     "sourceType": "government_document",
@@ -479,7 +509,7 @@
     "agendaItem": "Public Hearing"
   },
   {
-    "id": "src-meeting-22-video",
+    "id": "src-meeting-26-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-10",
     "url": "https://www.youtube.com/watch?v=Kw73gIsaSb4",
     "publishedDate": "2026-12-10",
@@ -489,7 +519,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-22-record",
+    "id": "src-meeting-26-record",
     "title": "Pittsburgh City Council Public Hearing — Pittsburgh City Council Public Hearing - 12/10/26 (Tax, Budget, & Citizen Participation)",
     "url": "https://www.youtube.com/watch?v=Kw73gIsaSb4",
     "publishedDate": "2026-12-10",
@@ -579,7 +609,7 @@
     "agendaItem": "Regular Board Meeting"
   },
   {
-    "id": "src-news-34",
+    "id": "src-news-35",
     "title": "Some disabled riders say they’ve been left behind by public transit",
     "url": "https://www.publicsource.org/prt-disabled-riders-accessibility/",
     "publishedDate": "2026-12-10",
@@ -629,7 +659,7 @@
     "agendaItem": "Regular Meeting"
   },
   {
-    "id": "src-news-28",
+    "id": "src-news-29",
     "title": "Mt. Lebanon School District hikes property tax bills on hundreds of residents",
     "url": "https://www.publicsource.org/mt-lebanon-school-district-property-assessment-appeals/",
     "publishedDate": "2026-12-14",
@@ -639,7 +669,7 @@
     "quote": "With an Allegheny County assessment fix still years away, one of the area’s more affluent districts has filed hundreds of appeals to boost collections on homes. Businesses have won lower assessments. "
   },
   {
-    "id": "src-meeting-23-video",
+    "id": "src-meeting-27-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-09",
     "url": "https://www.youtube.com/watch?v=379bLPzRYR4",
     "publishedDate": "2026-12-09",
@@ -649,7 +679,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-23-record",
+    "id": "src-meeting-27-record",
     "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/9/26",
     "url": "https://www.youtube.com/watch?v=379bLPzRYR4",
     "publishedDate": "2026-12-09",
@@ -677,26 +707,6 @@
     "sourceType": "meeting_record",
     "confidenceLevel": "high",
     "agendaItem": "Public Hearing"
-  },
-  {
-    "id": "src-meeting-25-video",
-    "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-08",
-    "url": "https://www.youtube.com/watch?v=lPuMhT6Cnvo",
-    "publishedDate": "2026-12-08",
-    "retrievedDate": "2026-12-16",
-    "sourceType": "video",
-    "confidenceLevel": "high",
-    "speaker": "City Channel Pittsburgh"
-  },
-  {
-    "id": "src-meeting-25-record",
-    "title": "Pittsburgh City Council Budget Hearing — Pittsburgh City Council Budget Hearing - 12/8/26",
-    "url": "https://www.youtube.com/watch?v=lPuMhT6Cnvo",
-    "publishedDate": "2026-12-08",
-    "retrievedDate": "2026-12-16",
-    "sourceType": "meeting_record",
-    "confidenceLevel": "high",
-    "agendaItem": "Budget Hearing"
   },
   {
     "id": "src-meeting-31-video",
@@ -739,7 +749,7 @@
     "agendaItem": "Board Meeting"
   },
   {
-    "id": "src-news-29",
+    "id": "src-news-30",
     "title": "UPMC Children’s president says cuts won’t hurt care, gives no layoff update",
     "url": "https://www.publicsource.org/upmc-childrens-pittsburgh-president-letter-medicaid-cuts/",
     "publishedDate": "2026-12-12",
@@ -749,7 +759,7 @@
     "quote": "Friday’s letter marks the hospital president's first direct response to the entire hospital staff since Public Source first reported last week that Children’s was facing cuts of between $90 million an"
   },
   {
-    "id": "src-news-30",
+    "id": "src-news-31",
     "title": "$15ish meal: It&#8217;s a glizzy good time at Dad&#8217;s Dog &#038; Burger In Bloomfield",
     "url": "https://www.publicsource.org/pittsburgh-meal-map-dads-dog-burger-bloomfield/",
     "publishedDate": "2026-12-11",
@@ -759,7 +769,7 @@
     "quote": "&#x1f37d;&#xfe0f; Restaurant: Dad’s Dog &#38; Burger&#x1f4cd; Location: 4830 Liberty Ave., Pittsburgh&#x23f1;&#xfe0f; Hours: 10 a.m.-6 p.m. daily.&#x1f310; Links: Website &#124; Instagram &#x2764;&#xf"
   },
   {
-    "id": "src-news-31",
+    "id": "src-news-32",
     "title": "How an Appalachian ‘kitchen witch’ prepares for winter",
     "url": "https://www.publicsource.org/dandelion-honey-folk-magic-beaver-county/",
     "publishedDate": "2026-12-11",
@@ -769,7 +779,7 @@
     "quote": "I’m not originally from Pittsburgh, but I might as well be. I’ve traveled throughout 16 countries and 43 states, and Appalachia is one of only a handful of places that has summoned the pagan side of m"
   },
   {
-    "id": "src-news-32",
+    "id": "src-news-33",
     "title": "URA advances Station Square and Larimer redevelopment plans",
     "url": "https://www.publicsource.org/ura-advances-station-square-and-larimer-redevelopment-plans/",
     "publishedDate": "2026-12-10",
@@ -779,7 +789,7 @@
     "quote": "Pittsburgh's redevelopment arm also heard plans for new Lower Hill housing. More conversation to come on the authority's tighter 2027 budget. The post URA advances Station Square and Larimer redevelop"
   },
   {
-    "id": "src-news-33",
+    "id": "src-news-34",
     "title": "Cash-strapped Pittsburgh owes reinstated cop $500K, union says",
     "url": "https://www.publicsource.org/pittsburgh-police-assault-supreme-court-union/",
     "publishedDate": "2026-12-10",
@@ -789,14 +799,24 @@
     "quote": "A judge found Aaron Fetty sexually assaulted another officer in 2022 but courts ruled that the city improperly fired him and awarded back pay. The post Cash-strapped Pittsburgh owes reinstated cop $50"
   },
   {
-    "id": "src-news-35",
-    "title": "PPS budget: Closing schools won’t close gap in finances",
-    "url": "https://www.publicsource.org/pittsburgh-public-schools-2027-budget-deficit/",
-    "publishedDate": "2026-12-09",
+    "id": "src-meeting-19-video",
+    "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-16",
+    "url": "https://www.youtube.com/watch?v=AKXuyzaSRIU",
+    "publishedDate": "2026-12-16",
     "retrievedDate": "2026-12-16",
-    "sourceType": "secondary",
-    "confidenceLevel": "medium",
-    "quote": "According to a PPS release, without the sweep of closures and consolidations approved through the Future-Ready Facilities Plan, the district’s projected operating deficit would be nearly $7 million hi"
+    "sourceType": "video",
+    "confidenceLevel": "high",
+    "speaker": "City Channel Pittsburgh"
+  },
+  {
+    "id": "src-meeting-19-record",
+    "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Standing Committees - 12/16/26",
+    "url": "https://www.youtube.com/watch?v=AKXuyzaSRIU",
+    "publishedDate": "2026-12-16",
+    "retrievedDate": "2026-12-16",
+    "sourceType": "meeting_record",
+    "confidenceLevel": "high",
+    "agendaItem": "Regular Meeting"
   },
   {
     "id": "src-news-16",
@@ -819,7 +839,47 @@
     "quote": "Aaron Charles Martin, 27, was charged with criminal homicide and related offenses following the fatal shooting of his sister, 26-year-old Charlee Martin, at an apartment complex on the 700 block of Mo"
   },
   {
-    "id": "src-meeting-19-video",
+    "id": "src-meeting-20-video",
+    "title": "City Channel Pittsburgh — City of Pittsburgh LGBTQIA+ Commission Meeting — 2026-12-15",
+    "url": "https://www.youtube.com/watch?v=UlqGu2fu9Ss",
+    "publishedDate": "2026-12-15",
+    "retrievedDate": "2026-12-16",
+    "sourceType": "video",
+    "confidenceLevel": "high",
+    "speaker": "City Channel Pittsburgh"
+  },
+  {
+    "id": "src-meeting-20-record",
+    "title": "City of Pittsburgh LGBTQIA+ Commission Regular Meeting — LGBTQIA+ Commission Meeting - 12/15/26",
+    "url": "https://www.youtube.com/watch?v=UlqGu2fu9Ss",
+    "publishedDate": "2026-12-15",
+    "retrievedDate": "2026-12-16",
+    "sourceType": "meeting_record",
+    "confidenceLevel": "high",
+    "agendaItem": "Regular Meeting"
+  },
+  {
+    "id": "src-meeting-22-video",
+    "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-15",
+    "url": "https://www.youtube.com/watch?v=8iXswsO6IDo",
+    "publishedDate": "2026-12-15",
+    "retrievedDate": "2026-12-16",
+    "sourceType": "video",
+    "confidenceLevel": "high",
+    "speaker": "City Channel Pittsburgh"
+  },
+  {
+    "id": "src-meeting-22-record",
+    "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Regular Meeting - 12/15/26",
+    "url": "https://www.youtube.com/watch?v=8iXswsO6IDo",
+    "publishedDate": "2026-12-15",
+    "retrievedDate": "2026-12-16",
+    "sourceType": "meeting_record",
+    "confidenceLevel": "high",
+    "agendaItem": "Regular Meeting"
+  },
+  {
+    "id": "src-meeting-23-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-14",
     "url": "https://www.youtube.com/watch?v=Ucm93x3EpxU",
     "publishedDate": "2026-12-14",
@@ -829,7 +889,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-19-record",
+    "id": "src-meeting-23-record",
     "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Post-Agenda - 12/14/26",
     "url": "https://www.youtube.com/watch?v=Ucm93x3EpxU",
     "publishedDate": "2026-12-14",
@@ -1049,7 +1109,7 @@
     "quote": "Hazelwood Green, redeveloped by RIDC from the former LTV Steel mill site, is becoming a nationally recognized hub for robotics, artificial intelligence, and life sciences with the official opening of "
   },
   {
-    "id": "src-meeting-20-video",
+    "id": "src-meeting-24-video",
     "title": "Pittsburgh Land Bank — Pittsburgh Land Bank Meeting — 2026-12-11",
     "url": "https://www.youtube.com/watch?v=NiVp3uQH9XY",
     "publishedDate": "2026-12-11",
@@ -1059,7 +1119,7 @@
     "speaker": "Pittsburgh Land Bank"
   },
   {
-    "id": "src-meeting-20-record",
+    "id": "src-meeting-24-record",
     "title": "Pittsburgh Land Bank Regular Meeting — Pittsburgh Land Bank Board of Directors Meeting - 12/11/26",
     "url": "https://www.youtube.com/watch?v=NiVp3uQH9XY",
     "publishedDate": "2026-12-11",
@@ -1069,7 +1129,7 @@
     "agendaItem": "Regular Meeting"
   },
   {
-    "id": "src-meeting-21-video",
+    "id": "src-meeting-25-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-10",
     "url": "https://www.youtube.com/watch?v=R-LWNn4y6ZM",
     "publishedDate": "2026-12-10",
@@ -1079,7 +1139,7 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-21-record",
+    "id": "src-meeting-25-record",
     "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Post-Agenda - 12/10/26",
     "url": "https://www.youtube.com/watch?v=R-LWNn4y6ZM",
     "publishedDate": "2026-12-10",
@@ -1109,7 +1169,7 @@
     "quote": "Pittsburgh's commercial development has slowed sharply since the pandemic, with approximately 17% of citywide office space vacant, prompting developers like Oxford Development to shift planned office "
   },
   {
-    "id": "src-meeting-24-video",
+    "id": "src-meeting-28-video",
     "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-09",
     "url": "https://www.youtube.com/watch?v=PnGNlHcEVXM",
     "publishedDate": "2026-12-09",
@@ -1119,30 +1179,10 @@
     "speaker": "City Channel Pittsburgh"
   },
   {
-    "id": "src-meeting-24-record",
+    "id": "src-meeting-28-record",
     "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Standing Committees - 12/9/26",
     "url": "https://www.youtube.com/watch?v=PnGNlHcEVXM",
     "publishedDate": "2026-12-09",
-    "retrievedDate": "2026-12-16",
-    "sourceType": "meeting_record",
-    "confidenceLevel": "high",
-    "agendaItem": "Regular Meeting"
-  },
-  {
-    "id": "src-meeting-26-video",
-    "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-08",
-    "url": "https://www.youtube.com/watch?v=0mp8FPqewVw",
-    "publishedDate": "2026-12-08",
-    "retrievedDate": "2026-12-16",
-    "sourceType": "video",
-    "confidenceLevel": "high",
-    "speaker": "City Channel Pittsburgh"
-  },
-  {
-    "id": "src-meeting-26-record",
-    "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Regular Meeting - 12/8/26",
-    "url": "https://www.youtube.com/watch?v=0mp8FPqewVw",
-    "publishedDate": "2026-12-08",
     "retrievedDate": "2026-12-16",
     "sourceType": "meeting_record",
     "confidenceLevel": "high",
@@ -1167,45 +1207,5 @@
     "sourceType": "meeting_record",
     "confidenceLevel": "high",
     "agendaItem": "Progress Monitoring"
-  },
-  {
-    "id": "src-meeting-27-video",
-    "title": "Pittsburgh Government Channel — Pittsburgh Commission on Human Relations (CHR) Meeting — 2026-12-07",
-    "url": "https://www.youtube.com/watch?v=t-hjY7-rkRU",
-    "publishedDate": "2026-12-07",
-    "retrievedDate": "2026-12-16",
-    "sourceType": "video",
-    "confidenceLevel": "high",
-    "speaker": "Pittsburgh Government Channel"
-  },
-  {
-    "id": "src-meeting-27-record",
-    "title": "Pittsburgh Commission on Human Relations (CHR) Regular Meeting — Pittsburgh Commission on Human Relations Meeting - 12/7/26",
-    "url": "https://www.youtube.com/watch?v=t-hjY7-rkRU",
-    "publishedDate": "2026-12-07",
-    "retrievedDate": "2026-12-16",
-    "sourceType": "meeting_record",
-    "confidenceLevel": "high",
-    "agendaItem": "Regular Meeting"
-  },
-  {
-    "id": "src-meeting-28-video",
-    "title": "City Channel Pittsburgh — Pittsburgh City Council Meeting — 2026-12-07",
-    "url": "https://www.youtube.com/watch?v=g_EWsPaQzaU",
-    "publishedDate": "2026-12-07",
-    "retrievedDate": "2026-12-16",
-    "sourceType": "video",
-    "confidenceLevel": "high",
-    "speaker": "City Channel Pittsburgh"
-  },
-  {
-    "id": "src-meeting-28-record",
-    "title": "Pittsburgh City Council Regular Meeting — Pittsburgh City Council Post-Agenda - 12/7/26",
-    "url": "https://www.youtube.com/watch?v=g_EWsPaQzaU",
-    "publishedDate": "2026-12-07",
-    "retrievedDate": "2026-12-16",
-    "sourceType": "meeting_record",
-    "confidenceLevel": "high",
-    "agendaItem": "Regular Meeting"
   }
 ]
