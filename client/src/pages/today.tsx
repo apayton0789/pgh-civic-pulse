@@ -62,28 +62,28 @@ function compositeScore(item: BriefingItem): number {
 
 function urgencyBadgeClass(urgency: BriefingItem["urgency"]) {
   switch (urgency) {
-    case "critical": return "bg-red-100 text-red-700 border-red-300 dark:bg-red-900/30 dark:text-red-300 dark:border-red-700";
-    case "high": return "bg-orange-100 text-orange-700 border-orange-300 dark:bg-orange-900/30 dark:text-orange-300 dark:border-orange-700";
-    case "medium": return "bg-yellow-100 text-yellow-700 border-yellow-300 dark:bg-yellow-900/30 dark:text-yellow-300 dark:border-yellow-700";
-    case "low": return "bg-gray-100 text-gray-600 border-gray-300 dark:bg-gray-800/50 dark:text-gray-400 dark:border-gray-600";
+    case "critical": return "bg-red-100 text-red-800 border-red-300 dark:bg-red-900/30 dark:text-red-200 dark:border-red-700";
+    case "high": return "bg-orange-100 text-orange-800 border-orange-300 dark:bg-orange-900/30 dark:text-orange-200 dark:border-orange-700";
+    case "medium": return "bg-yellow-100 text-yellow-900 border-yellow-300 dark:bg-yellow-900/30 dark:text-yellow-200 dark:border-yellow-700";
+    case "low": return "bg-gray-100 text-gray-800 border-gray-300 dark:bg-gray-800/50 dark:text-gray-200 dark:border-gray-600";
   }
 }
 
 function govLevelBadgeClass(level: BriefingItem["governmentLevel"]) {
   switch (level) {
-    case "local": return "border-blue-400/50 text-blue-600 dark:text-blue-400";
-    case "county": return "border-indigo-400/50 text-indigo-600 dark:text-indigo-400";
-    case "state": return "border-purple-400/50 text-purple-600 dark:text-purple-400";
-    case "regional": return "border-teal-400/50 text-teal-600 dark:text-teal-400";
-    case "federal": return "border-rose-400/50 text-rose-600 dark:text-rose-400";
+    case "local": return "border-blue-400/50 text-blue-800 dark:text-blue-300";
+    case "county": return "border-indigo-400/50 text-indigo-800 dark:text-indigo-300";
+    case "state": return "border-purple-400/50 text-purple-800 dark:text-purple-300";
+    case "regional": return "border-teal-400/50 text-teal-800 dark:text-teal-300";
+    case "federal": return "border-rose-400/50 text-rose-800 dark:text-rose-300";
   }
 }
 
 function confidenceBadge(level: BriefingItem["confidenceLevel"]) {
   switch (level) {
-    case "high": return <Badge variant="outline" className="text-[10px] px-1 py-0 border-emerald-400/50 text-emerald-600 dark:text-emerald-400"><Shield className="h-2.5 w-2.5 mr-0.5 inline" />High confidence</Badge>;
-    case "medium": return <Badge variant="outline" className="text-[10px] px-1 py-0 border-yellow-400/50 text-yellow-600 dark:text-yellow-400">Medium confidence</Badge>;
-    case "low": return <Badge variant="outline" className="text-[10px] px-1 py-0 border-gray-400/50 text-gray-500">Low confidence</Badge>;
+    case "high": return <Badge variant="outline" className="text-[10px] px-1 py-0 border-emerald-400/50 text-emerald-800 dark:text-emerald-300"><Shield className="h-2.5 w-2.5 mr-0.5 inline" />High confidence</Badge>;
+    case "medium": return <Badge variant="outline" className="text-[10px] px-1 py-0 border-yellow-400/50 text-yellow-900 dark:text-yellow-200">Medium confidence</Badge>;
+    case "low": return <Badge variant="outline" className="text-[10px] px-1 py-0 border-gray-400/50 text-gray-700 dark:text-gray-300">Low confidence</Badge>;
   }
 }
 
@@ -146,8 +146,9 @@ function FilterBar({
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2">
         {/* Date from */}
         <div>
-          <label className="text-xs text-muted-foreground block mb-1">From</label>
+          <label htmlFor="filter-date-from" className="text-xs text-foreground block mb-1">From date</label>
           <input
+            id="filter-date-from"
             type="date"
             value={filters.dateFrom}
             onChange={(e) => onChange({ ...filters, dateFrom: e.target.value })}
@@ -158,8 +159,9 @@ function FilterBar({
 
         {/* Date to */}
         <div>
-          <label className="text-xs text-muted-foreground block mb-1">To</label>
+          <label htmlFor="filter-date-to" className="text-xs text-foreground block mb-1">To date</label>
           <input
+            id="filter-date-to"
             type="date"
             value={filters.dateTo}
             onChange={(e) => onChange({ ...filters, dateTo: e.target.value })}
@@ -170,8 +172,9 @@ function FilterBar({
 
         {/* Government level */}
         <div>
-          <label className="text-xs text-muted-foreground block mb-1">Gov Level</label>
+          <label htmlFor="filter-gov-level" className="text-xs text-foreground block mb-1">Government level</label>
           <select
+            id="filter-gov-level"
             value={filters.govLevel}
             onChange={(e) => onChange({ ...filters, govLevel: e.target.value })}
             className="w-full rounded-md border bg-background px-2 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-primary/50"
@@ -186,8 +189,9 @@ function FilterBar({
 
         {/* Source type */}
         <div>
-          <label className="text-xs text-muted-foreground block mb-1">Source Type</label>
+          <label htmlFor="filter-source-type" className="text-xs text-foreground block mb-1">Source type</label>
           <select
+            id="filter-source-type"
             value={filters.sourceType}
             onChange={(e) => onChange({ ...filters, sourceType: e.target.value })}
             className="w-full rounded-md border bg-background px-2 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-primary/50"
@@ -202,8 +206,9 @@ function FilterBar({
 
         {/* Urgency */}
         <div>
-          <label className="text-xs text-muted-foreground block mb-1">Urgency</label>
+          <label htmlFor="filter-urgency" className="text-xs text-foreground block mb-1">Urgency</label>
           <select
+            id="filter-urgency"
             value={filters.urgency}
             onChange={(e) => onChange({ ...filters, urgency: e.target.value })}
             className="w-full rounded-md border bg-background px-2 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-primary/50"
@@ -220,15 +225,17 @@ function FilterBar({
         {/* Video only toggle */}
         <div className="flex items-end">
           <button
+            type="button"
+            aria-pressed={filters.videoOnly}
             onClick={() => onChange({ ...filters, videoOnly: !filters.videoOnly })}
             className={`w-full rounded-md border px-2 py-1.5 text-xs font-medium flex items-center justify-center gap-1.5 transition-colors ${
               filters.videoOnly
-                ? "bg-red-50 border-red-300 text-red-700 dark:bg-red-900/30 dark:border-red-700 dark:text-red-300"
+                ? "bg-red-50 border-red-300 text-red-800 dark:bg-red-900/30 dark:border-red-700 dark:text-red-200"
                 : "bg-background hover:bg-muted/50"
             }`}
             data-testid="filter-video-only"
           >
-            <Video className="h-3.5 w-3.5" />
+            <Video className="h-3.5 w-3.5 shrink-0" />
             {filters.videoOnly ? "Video Sources On" : "Video Sources"}
           </button>
         </div>
@@ -263,7 +270,7 @@ function BriefingItemCard({ item, rank }: { item: BriefingItem; rank: number }) 
             {item.categoryTag}
           </Badge>
           {hasVideo && (
-            <Badge variant="outline" className="text-xs px-1.5 py-0 border-red-400/50 text-red-600 dark:text-red-400 gap-0.5">
+            <Badge variant="outline" className="text-xs px-1.5 py-0 border-red-400/50 text-red-800 dark:text-red-300 gap-0.5">
               <Video className="h-2.5 w-2.5" /> Video
             </Badge>
           )}
@@ -295,7 +302,7 @@ function BriefingItemCard({ item, rank }: { item: BriefingItem; rank: number }) 
           <div className="flex-1 min-w-0">
             <p className="text-sm font-medium">{item.actionNeeded}</p>
             {item.deadline && (
-              <p className="text-sm flex items-center gap-1 text-orange-600 dark:text-orange-400 font-medium mt-0.5">
+              <p className="text-sm flex items-center gap-1 text-orange-800 dark:text-orange-300 font-medium mt-0.5">
                 <Calendar className="h-3.5 w-3.5" />
                 Deadline: {item.deadline}
               </p>
@@ -317,14 +324,14 @@ function BriefingItemCard({ item, rank }: { item: BriefingItem; rank: number }) 
             >
               <Video className="h-4 w-4 text-red-600 dark:text-red-400 shrink-0" />
               <div className="flex-1 min-w-0">
-                <p className="text-sm font-medium text-red-700 dark:text-red-300">
+                <p className="text-sm font-medium text-red-800 dark:text-red-200">
                   Watch on YouTube — full transcript available
                 </p>
-                <p className="text-xs text-red-600/70 dark:text-red-400/70">
+                <p className="text-xs text-red-800 dark:text-red-200">
                   Click “Show transcript” in the description panel on YouTube
                 </p>
               </div>
-              <ExternalLink className="h-4 w-4 text-red-600 dark:text-red-400 shrink-0 opacity-70 group-hover:opacity-100" />
+              <ExternalLink className="h-4 w-4 text-red-800 dark:text-red-300 shrink-0" />
             </a>
           );
         })()}
@@ -361,7 +368,7 @@ function BriefingItemCard({ item, rank }: { item: BriefingItem; rank: number }) 
           {item.sources.some(s => s.quote) && (
             <div className="mt-2 pt-2 border-t border-muted space-y-1">
               {item.sources.filter(s => s.quote).map((src, i) => (
-                <blockquote key={i} className="text-xs text-foreground/60 italic pl-3 border-l-2 border-muted-foreground/20">
+                <blockquote key={i} className="text-xs text-foreground/80 italic pl-3 border-l-2 border-muted-foreground/20">
                   "{src.quote}"
                   {src.speaker && <span className="not-italic font-medium"> — {src.speaker}</span>}
                 </blockquote>
@@ -401,7 +408,7 @@ function BriefingItemCard({ item, rank }: { item: BriefingItem; rank: number }) 
                             ) : null
                           ))}
                           {bullet.videoRef && (
-                            <span className="text-xs text-red-500 font-medium ml-1">{bullet.videoRef}</span>
+                            <span className="text-xs text-red-800 dark:text-red-300 font-medium ml-1">{bullet.videoRef}</span>
                           )}
                         </span>
                       </li>
@@ -421,7 +428,7 @@ function BriefingItemCard({ item, rank }: { item: BriefingItem; rank: number }) 
                     <div key={i} className="flex items-center gap-2 text-sm">
                       {vt.url ? (
                         <a href={vt.url} target="_blank" rel="noopener noreferrer"
-                          className="text-red-500 hover:text-red-400 font-mono text-xs font-medium flex items-center gap-1">
+                          className="text-red-800 hover:text-red-900 dark:text-red-300 font-mono text-xs font-medium flex items-center gap-1">
                           <ExternalLink className="h-3 w-3" />[{vt.timestamp}]
                         </a>
                       ) : (
@@ -543,18 +550,18 @@ export default function Today() {
           <p className="text-xl font-bold">{totalItems}</p>
         </div>
         <div className="rounded-lg border border-red-200 bg-red-50 dark:bg-red-900/20 px-3 py-2">
-          <p className="text-xs text-red-600 dark:text-red-400">Critical / High</p>
-          <p className="text-xl font-bold text-red-700 dark:text-red-300">{highCount}</p>
+          <p className="text-xs text-red-800 dark:text-red-200">Critical / High</p>
+          <p className="text-xl font-bold text-red-800 dark:text-red-200">{highCount}</p>
         </div>
         <div className="rounded-lg border border-orange-200 bg-orange-50 dark:bg-orange-900/20 px-3 py-2">
-          <p className="text-xs text-orange-600 dark:text-orange-400">Feedback Open</p>
-          <p className="text-xl font-bold text-orange-700 dark:text-orange-300">{feedbackCount}</p>
+          <p className="text-xs text-orange-800 dark:text-orange-200">Feedback Open</p>
+          <p className="text-xl font-bold text-orange-900 dark:text-orange-200">{feedbackCount}</p>
         </div>
         <div className="rounded-lg border border-red-200 bg-red-50/50 dark:bg-red-900/10 px-3 py-2">
-          <p className="text-xs text-red-600 dark:text-red-400 flex items-center gap-1">
+          <p className="text-xs text-red-800 dark:text-red-200 flex items-center gap-1">
             <Video className="h-3 w-3" /> Video Evidence
           </p>
-          <p className="text-xl font-bold text-red-700 dark:text-red-300">{videoCount}</p>
+          <p className="text-xl font-bold text-red-800 dark:text-red-200">{videoCount}</p>
         </div>
       </div>
 

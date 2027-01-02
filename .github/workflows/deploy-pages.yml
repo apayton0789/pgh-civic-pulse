@@ -38,6 +38,8 @@ jobs:
 
       - run: npm ci
 
+      - run: node scripts/check-public-text.mjs client/public
+
       - name: Build client
         run: npx vite build --config vite.config.ts
 

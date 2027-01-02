@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MessageCircle, X, ExternalLink } from "lucide-react";
 
 const CATEGORIES = [
@@ -19,6 +19,26 @@ export function SuggestionBox() {
   const [open, setOpen] = useState(false);
   const [text, setText] = useState("");
   const [category, setCategory] = useState("general");
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const wasOpenRef = useRef(false);
+
+  const closeSuggestions = () => setOpen(false);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") closeSuggestions();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [open]);
+
+  useEffect(() => {
+    if (wasOpenRef.current && !open) {
+      triggerRef.current?.focus();
+    }
+    wasOpenRef.current = open;
+  }, [open]);
 
   const handleSubmit = () => {
     if (!text.trim()) return;
@@ -33,12 +53,15 @@ export function SuggestionBox() {
   if (!open) {
     return (
       <button
+        ref={triggerRef}
+        type="button"
         onClick={() => setOpen(true)}
         className="fixed bottom-4 right-4 z-50 flex items-center gap-2 px-4 py-2.5 rounded-full bg-primary text-primary-foreground shadow-lg hover:bg-primary/90 transition-all text-sm font-medium"
         data-testid="button-open-suggestions"
-        title="Share a suggestion"
+        aria-label="Suggestions"
+        title="Suggestions"
       >
-        <MessageCircle className="h-4 w-4" />
+        <MessageCircle className="h-4 w-4" aria-hidden="true" />
         <span className="hidden sm:inline">Suggestions</span>
       </button>
     );
@@ -48,19 +71,23 @@ export function SuggestionBox() {
     <div
       className="fixed bottom-4 right-4 z-50 w-80 bg-background border rounded-xl shadow-2xl overflow-hidden"
       data-testid="suggestion-box"
+      role="dialog"
+      aria-labelledby="suggestion-box-title"
     >
       {/* Header */}
       <div className="flex items-center justify-between px-4 py-3 bg-primary text-primary-foreground">
         <div className="flex items-center gap-2">
           <MessageCircle className="h-4 w-4" />
-          <span className="text-sm font-semibold">Share Your Thoughts</span>
+          <span id="suggestion-box-title" className="text-sm font-semibold">Share Your Thoughts</span>
         </div>
         <button
-          onClick={() => setOpen(false)}
+          type="button"
+          aria-label="Close suggestions"
+          onClick={closeSuggestions}
           className="p-1 rounded-md hover:bg-white/20 transition-colors"
           data-testid="button-close-suggestions"
         >
-          <X className="h-4 w-4" />
+          <X className="h-4 w-4" aria-hidden="true" />
         </button>
       </div>
 
@@ -80,7 +107,9 @@ export function SuggestionBox() {
         </p>
 
         {/* Category selector */}
+        <label htmlFor="suggestion-category" className="sr-only">Suggestion category</label>
         <select
+          id="suggestion-category"
           value={category}
           onChange={(e) => setCategory(e.target.value)}
           className="w-full appearance-none rounded-md border bg-background px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/50"
@@ -94,7 +123,9 @@ export function SuggestionBox() {
         </select>
 
         {/* Text input */}
+        <label htmlFor="suggestion-text" className="sr-only">Suggestion details</label>
         <textarea
+          id="suggestion-text"
           value={text}
           onChange={(e) => setText(e.target.value)}
           placeholder="What would you like to see improved?"
@@ -110,6 +141,7 @@ export function SuggestionBox() {
             {text.length}/1000
           </span>
           <button
+            type="button"
             onClick={handleSubmit}
             disabled={!text.trim()}
             className="flex items-center gap-1.5 px-4 py-1.5 rounded-md bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"

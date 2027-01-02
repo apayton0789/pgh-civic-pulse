@@ -88,7 +88,7 @@ export function ActivityMapComponent({
   const mapContainerRef = useRef<HTMLDivElement>(null);
   const neighborhoodLayerRef = useRef<L.GeoJSON | null>(null);
   const municipalityLayerRef = useRef<L.GeoJSON | null>(null);
-  const markerLayerRef = useRef<L.LayerGroup | null>(null);
+  const markerLayerRef = useRef<L.FeatureGroup | null>(null);
   const [showNeighborhoods, setShowNeighborhoods] = useState(true);
   const [showMunicipalities, setShowMunicipalities] = useState(!mini);
   const [showMarkers, setShowMarkers] = useState(true);
@@ -319,7 +319,7 @@ export function ActivityMapComponent({
 
     if (!showMarkers || markers.length === 0) return;
 
-    const layerGroup = L.layerGroup();
+    const layerGroup = L.featureGroup();
 
     for (const m of markers) {
       const icon = createMarkerIcon(m.type);
