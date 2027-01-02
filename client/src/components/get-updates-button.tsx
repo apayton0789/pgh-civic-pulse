@@ -64,7 +64,7 @@ export function GetUpdatesButton() {
       <Button
         variant="outline"
         size="sm"
-        className="gap-1.5 text-xs"
+        className="gap-1.5 text-xs text-sidebar-foreground border-sidebar-foreground/40 hover:bg-sidebar-accent/50"
         onClick={() => setOpen(true)}
         data-testid="button-get-updates"
       >

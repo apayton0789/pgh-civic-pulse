@@ -28,3 +28,7 @@ analytics_data.json
 .env
 .env.local
 .env.*.local
+
+# Playwright
+playwright-report/
+test-results/

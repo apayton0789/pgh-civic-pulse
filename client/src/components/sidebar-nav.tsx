@@ -65,14 +65,16 @@ export function SidebarNav() {
           <h1 className="text-lg font-bold tracking-tight text-sidebar-foreground">
             PGH <span className="text-[hsl(var(--sidebar-primary))]">Civic Pulse</span>
           </h1>
-          <p className="text-[10px] text-sidebar-foreground/50 mt-0.5">
+          <p className="text-[10px] text-sidebar-foreground/80 mt-0.5">
             Pittsburgh Governance Dashboard
           </p>
         </div>
         {/* Close button on mobile */}
         <button
+          type="button"
+          aria-label="Close navigation menu"
           onClick={() => setMobileOpen(false)}
-          className="md:hidden p-1.5 rounded-md text-sidebar-foreground/70 hover:bg-sidebar-accent/50"
+          className="md:hidden p-1.5 rounded-md text-sidebar-foreground/80 hover:bg-sidebar-accent/50"
           data-testid="button-close-sidebar"
         >
           <X className="h-5 w-5" />
@@ -90,13 +92,15 @@ export function SidebarNav() {
           return (
             <button
               key={item.path}
+              type="button"
               data-testid={`nav-${item.label.toLowerCase()}`}
               onClick={() => setLocation(item.path)}
+              aria-current={isActive ? "page" : undefined}
               className={cn(
                 "flex items-center gap-3 w-full rounded-md px-3 py-2.5 text-sm font-medium transition-colors",
                 isActive
                   ? "bg-sidebar-accent text-[hsl(var(--sidebar-primary))]"
-                  : "text-sidebar-foreground/70 hover:bg-sidebar-accent/50 hover:text-sidebar-foreground"
+                  : "text-sidebar-foreground/80 hover:bg-sidebar-accent/50 hover:text-sidebar-foreground"
               )}
             >
               <item.icon className="h-4 w-4" />
@@ -114,9 +118,11 @@ export function SidebarNav() {
       {/* Dark mode toggle */}
       <div className="px-3 py-2 border-t border-sidebar-border">
         <button
+          type="button"
           data-testid="dark-mode-toggle"
           onClick={() => setDark(!dark)}
-          className="flex items-center gap-3 w-full rounded-md px-3 py-2 text-sm font-medium text-sidebar-foreground/70 hover:bg-sidebar-accent/50 hover:text-sidebar-foreground transition-colors"
+          aria-pressed={dark}
+          className="flex items-center gap-3 w-full rounded-md px-3 py-2 text-sm font-medium text-sidebar-foreground/80 hover:bg-sidebar-accent/50 hover:text-sidebar-foreground transition-colors"
         >
           {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           {dark ? "Light Mode" : "Dark Mode"}
@@ -138,6 +144,9 @@ export function SidebarNav() {
         data-testid="mobile-topbar"
       >
         <button
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded={mobileOpen}
           onClick={() => setMobileOpen(true)}
           className="p-1.5 rounded-md hover:bg-sidebar-accent/50"
           data-testid="button-open-sidebar"
@@ -148,9 +157,12 @@ export function SidebarNav() {
           PGH <span className="text-[hsl(var(--sidebar-primary))]">Civic Pulse</span>
         </h1>
         <button
+          type="button"
           data-testid="mobile-dark-toggle"
+          aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
+          aria-pressed={dark}
           onClick={() => setDark(!dark)}
-          className="ml-auto p-1.5 rounded-md text-sidebar-foreground/70 hover:bg-sidebar-accent/50"
+          className="ml-auto p-1.5 rounded-md text-sidebar-foreground/80 hover:bg-sidebar-accent/50"
         >
           {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
         </button>

@@ -63,9 +63,19 @@ function App() {
         <Toaster />
         <Router hook={useHashLocation}>
           <AnalyticsWrapper>
+            <a
+              href="#main-content"
+              className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:rounded-md focus:border focus:bg-background focus:px-3 focus:py-2 focus:text-sm focus:font-medium focus:text-foreground focus:shadow-lg md:focus:left-[15.5rem]"
+              onClick={(event) => {
+                event.preventDefault();
+                document.getElementById("main-content")?.focus();
+              }}
+            >
+              Skip to main content
+            </a>
             <div className="flex h-screen overflow-hidden">
               <SidebarNav />
-              <main className="flex-1 overflow-auto pt-12 md:pt-0">
+              <main id="main-content" tabIndex={-1} className="flex-1 overflow-auto pt-12 md:pt-0 pb-24 scroll-pb-24">
                 <AppRouter />
               </main>
             </div>
